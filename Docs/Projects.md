@@ -2,255 +2,706 @@
 
 ---
 
-## Aureon
+## 1. Jotvibekx
 
-Aureon is a zero-rated, offline-first digital wellness platform and multi-agent mental health companion designed for students in resource-constrained and regional academic settings. Built on a Python and FastAPI core, the system orchestrates a collaborative network of four specialized AI agents (Clinical Triage, Empathetic CBT Companion, Resource Matching, and Escalation Agent) using the Google Agent Development Kit (ADK 2.0) and the Agent2Agent (A2A) protocol. To ensure student privacy and DPDPA compliance, the platform routes traffic through a Microsoft Presidio PII scrubbing engine and an OTP-based consent gateway before executing query tokenization. The mobile client is developed using React Native and caches self-care logs, wellness tools, and acoustic libraries locally via SQLite and WatermelonDB, enabling 24/7 access during offline states. The system features an anonymous messaging bridge for WhatsApp and Telegram, zero-rated telecom bandwidth integration, and an administrative dashboard showing de-identified analytics logs. It provides students with a secure, stigma-free wellness sanctuary.
+Jotvibekx is a multi-module AI agent curriculum and engineering showcase designed to document a progressive five-day journey from foundational AI agent concepts and vibe coding to spec-driven, production-grade agentic systems. It addresses the gap between rapid AI prototyping and production reliability by providing five hands-on daily modules (`D1`–`D5`) alongside an interactive browser-based learning journal (`Journal.html`) for AI engineers, students, and builders.
 
----
+The frontend is developed using React 19, TypeScript, Vite, Tailwind CSS, and `motion` for the Day 1 Atmospheric Simulator and Day 5 `AuditSentry_frontend` compliance portal, paired with `Journal.html`. The visual system incorporates an interactive day-by-day layout, reflective sections, and process-flow diagrams to deliver a consistent experience across modern web browsers.
 
-## Walsecact
+The application's core functionality includes the Day 1 Atmospheric Particle Simulator (`@google/genai`), Day 2 Skyhook Google Drive OAuth2 uploader, Day 3 Zephyr Weather Assistant with reusable Antigravity skills, Day 4 VibeCarapace security shield and evaluation suite, and Day 5 AuditSentry expense compliance portal. These modules enable users to trace how vibe coding evolves into tool interoperability, reusable skills, threat modeling, and spec-driven production services.
 
-Walsecact is a zero-trust decentralized security mesh designed for Multi-Agent Systems (MAS) operating over protocols like the Model Context Protocol (MCP) and Agent-to-Agent (A2A). The platform operates as a local sidecar proxy intercepting MCP JSON-RPC stdio/SSE streams, built on Node.js (Express) or Python (FastAPI). The audit and SOAR engine implements hash-chained logging using SQLite (WAL Mode), a Docker SDK/API for container quarantine scripts, and a MongoDB Atlas instance. The frontend console is built with React, Tailwind CSS, Recharts, and Socket.IO, displaying dynamic maps of data flows, drift metrics, and audit logs. The system is designed to provide secure, autonomous multi-agent orchestration, protecting agent pipelines from injection exploits and malicious data propagation.
+The backend architecture utilizes Python, Google ADK (`google-adk`), FastAPI, and the A2A SDK to handle agent orchestration, tool execution, and compliance workflows. Data and artifacts are managed through Google Drive APIs, evaluation datasets (`eval_set_1.evalset.json`), and structured markdown/JSON specs, with OpenTelemetry tracing and Google GenAI providing observability and LLM intelligence.
 
----
+The system incorporates OAuth2 (`google-auth-oauthlib`), `.pre-commit-config.yaml` hooks, `threat_model.md` guardrails, and `security.py` validation to protect agent workflows and enforce security boundaries. Performance and reliability are maintained through unit/integration/eval test suites, Docker containerization, and Terraform/HCL infrastructure configurations.
 
-## Trifecta
-
-Trifecta is an advanced educational AI assistant and student workspace platform designed to compile personalized, multi-turn study pathways. Built on a Python FastAPI backend and a React frontend, the system orchestrates a collaborative network of four sub-agents (Security Checkpoint, Interactive Quiz Agent, Weakness Tracker Agent, and Study Plan Generator Agent) using the Google Agents SDK and FastMCP. The application uses Microsoft Presidio to scrub PII and scans inputs for injection exploits. To ensure academic alignment and safety, the workflow incorporates two distinct Human-in-the-Loop checkpoints (Security Escalation and Study Plan Approval) that require teacher or parent approval via an administrative dashboard. To ground study sessions, the system runs local RAG searches over indexed files using FastMCP and queries Groq Llama 3 models to compile dynamic 5-question quizzes and custom 7-day study schedules. The React dashboard features real-time KPI metrics, active session auditing, and a drag-and-drop document upload interface.
+The platform is intended for AI engineers, students, and builders, providing a complete, verifiable blueprint for moving from "vibes to production." Its modular architecture supports future extensions such as additional agent skills, expanded evaluation benchmarks, and cloud-native deployments.
 
 ---
 
-## Cadence
+## 2. Echovexel
 
-Cadence is an autonomous work orchestration platform for teams and agencies designed to distribute, optimize, predict, and coordinate human workflows. The frontend is built on Next.js 16 (React 19, App Router) and Tailwind CSS v4, while the backend leverages tRPC or NestJS/Hono on Bun, with PostgreSQL and Prisma managing data persistence and workspace-level row-isolation. The platform features an advanced auto-assignment engine that parses spreadsheet uploads using SheetJS, matching tasks to team members based on capacity and skill profiles. To automate core operations, the system integrates the Google Agent Development Kit (ADK) alongside the Vercel AI SDK to coordinate multi-agent workflows, utilizing Claude for reasoning, Groq for low-latency scoring, and Gemini for multimodal file processing. The application contains an embedded code sandbox and test runner for code validation, interactive Gantt and kanban dashboards, and a white-labeling portal for client agencies. It transitions traditional project management into active, autonomous work execution.
+Echovexel is a full-stack AI meeting intelligence and institutional memory platform designed to convert raw meeting audio and reports into a structured, queryable relational knowledge graph. It addresses the loss of organizational context in unindexed recordings by providing automated transcription, semantic search, and action-item extraction for engineering teams, product organizations, and enterprise operators.
 
----
+The frontend is developed using React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, Three.js / React Three Fiber (`Scene3D.tsx`), and Lucide icons, implementing a collapsible sidebar (`Sidebar.tsx`), floating `AICompanion` widget, `EntityGraph`, `DeltaAudit`, and `SynapseHub` views. The visual system incorporates a dark-themed command cockpit with mobile drawer support (`isSidebarOpenOnMobile`) to deliver a consistent user experience across desktop and mobile devices.
 
-## FaceShield-Authentication
+The application's core functionality includes live browser audio recording (`AudioRecorder.tsx`), audio/report ingestion (`CreateMeeting.tsx`), semantic search, and conversational Q&A (`ChatWithNotes.tsx`). These modules enable users to capture spoken decisions, inspect interactive waveforms and entity graphs, and query historical meeting context.
 
-FaceShield-Authentication is an edge-AI facial recognition, PPE compliance, and passive liveness verification system designed for the NHAI Innovation Hackathon 7.0. The edge biometrics service is built in Python using FastAPI, running localized face-detection and ArcFace feature-extraction models via the ONNX Runtime. A NestJS API Gateway directs platform requests to the edge service or to a cloud PostgreSQL database managed via Prisma. To handle offline construction environments, the system maintains a decoupled dual-database architecture using an edge SQLite cache that syncs data back using an exponential backoff algorithm when connections resume. Visual compliance checks are handled locally via OpenCV to audit hard hats and safety vests before computing a composite identity trust score. The frontend dashboard is built in React 19, providing supervisors with real-time site stats, spoof attempt logs, and enrollment forms. The system delivers offline-capable, tamper-proof biometric checks at toll gates.
+The backend architecture utilizes Express 4 (TypeScript) in `backend/` (`MeetingsController.ingest`, `logs.routes.ts`) to handle ingestion, API routing, and audit logging. Data is managed through MongoDB via Mongoose with an automatic in-memory and `localStorage` fallback when offline. Hugging Face Whisper (`openai/whisper-large-v3`), `sentence-transformers/all-MiniLM-L6-v2`, Groq (`llama-3.1-8b-instant`), and Google Gemini (`gemini-3-flash-preview`) provide transcription, vector embeddings, and structured extraction.
 
----
+The system incorporates explicit consent workflows, compliance vault auditing (`ComplianceVault`), and structured logging to protect meeting data and enforce access boundaries. Performance is optimized through dual-mode persistence and asynchronous ingestion pipelines.
 
-## AegisNet-IDS
-
-AegisNet-IDS is an enterprise-grade security platform integrating intrusion detection, log analytics, and automated orchestration (SIEM and SOAR) capabilities. The system operates by capturing in-line network traffic using libpcap (Npcap on Windows hosts) and running raw data streams through Snort 3 for signature-based packet inspection. To supplement signature detection, the system forwards alert metrics to a machine learning engine running an unsupervised Isolation Forest model, which profiles network activities over a rolling sixty-second window to spot zero-day anomalies. Discovered threats are aggregated into multi-stage attack paths using a Graph Theory correlation engine powered by NetworkX, which maps related events from reconnaissance to system delivery. Real-time visualization and alerting are delivered to analysts via a web dashboard built with React, Vite, and Tailwind CSS, communicating through asynchronous WebSockets with a backend managed by FastAPI. For mitigation, the SOAR engine uses thread-safe command execution blocks that interface with host drivers like iptables or netsh to quarantine attackers. The resulting setup offers sub-second incident grouping and automated threat mitigation in virtualization environments.
+The platform is intended for engineering teams, operations leads, and knowledge workers, providing searchable institutional memory and automated decision tracking. Its modular architecture supports future extensions such as additional LLM providers, deeper CRM/issue-tracker integrations, and enterprise SSO.
 
 ---
 
-## EntityEase-DataPlatform
+## 3. Texnlporx
 
-EntityEase-DataPlatform is a clinical entity extraction and ICD-11 classification platform designed to automate billing reconciliation and medical note audit trails. The backend is written in FastAPI, integrating a hybrid Hierarchical Attention Network and BioBERT models to extract clinical concepts from narratives. To match these extracted entities with ICD-11 codes, the system maps vectors against a dense FAISS index containing over seventeen thousand classifications. The FastAPI server offloads CPU-intensive PyTorch inference tasks to independent thread executors via asyncio, ensuring that the main uvicorn loop remains responsive. Real-time updates and collaborative auditing workflows are synchronized across React client dashboards using persistent WebSocket connections. Security compliance is maintained through HIPAA-safe de-identification filters, session-based access controllers, and immutable logs written to MongoDB for every audit edit. The platform reduces administrative overhead, returning valuable time to clinicians.
+Texnlporx is a modular Python NLP library and command-line tool designed to explore unstructured text through classical natural language processing analysis. It addresses the effort of inspecting raw text by providing a configurable local pipeline for sentiment, entities, keywords, readability, topics, summaries, and statistics for students and developers.
 
----
+The frontend consists of an interactive terminal prompt (`main.py`) alongside a separate static HTML, CSS, and JavaScript browser demonstration (`web_gui/index.html`). The visual system in `web_gui/` incorporates a dark interface with gradient accents, cards, and terminal-style output to illustrate sample results across desktop and mobile viewports.
 
-## Agentic-AI-Journey
+The application's core functionality includes text-analysis pipeline execution (`NLPPipeline`), multi-format file loading (`TXT`, `CSV`, `JSON`, `PDF` via `FileLoader`), configurable keyword/topic/summarization settings, and n-gram/caching support. These modules enable users to analyze strings or files locally via `analyze_text` and `analyze_file` and inspect structured `AnalysisResult` dataclasses.
 
-Agentic-AI-Journey is a structured developer journal, project catalog, and assignment repository chronicling an intensive 5-day course in agentic programming and vibe coding. Built using the Google Agent Development Kit (ADK 2.0) and Python 3.13, the repository documents the daily transition from basic natural language prompting to secure, production-grade agentic architectures. The codebase is organized into five sequential directories containing daily assignment milestones: 'Atmospheric' (basic agents), 'Skyhook' (tool interoperability), 'Zephyr' (agent skills), 'VibeCarapace' (security gates), and 'AuditSentry' (spec-driven validation and state resumption). The user interface is built as a responsive Single Page Application (SPA) student workspace using React, which integrates with a FastAPI backend to stream agent telemetry and logs. The project demonstrates practical methods for aligning non-deterministic LLM behaviors with strict validation protocols, pre-commit security gates, and audit trails.
+The backend architecture utilizes a modular Python package (`text_insight`) with no external web server or database dependencies. Data is managed locally in memory and via file-system inputs/outputs, with optional caching for repeated runs.
 
----
+The system operates entirely offline with local execution, avoiding external API calls or remote data transmission. Performance is optimized through configurable preprocessing and result caching.
 
-## CONNIFY-APP
-
-CONNIFY-APP is a zero-trust, privacy-first community assistance protocol and mobile application designed to coordinate human-to-human support. Built using a React Native and Expo client for mobile devices alongside a Next.js web portal, the application uses a Node.js API Gateway (Express/Fastify) to manage request routing and rate limiting. The core architecture replicates decentralized identity patterns used in agentic systems, implementing an Episode Service to create ephemeral request identifiers (DIDs) and a Trust Capsule Service that issues time-bound, cryptographically signed permission tokens. Proximity verification and helper matching are executed through a multi-signal protocol combining GPS coordinates, Wi-Fi handshakes, and QR token validation. To protect user privacy, a Selective Disclosure Engine filters requester details, while ephemeral communication channels are destroyed immediately upon capsule expiration. The database layer uses a decoupled structure that persists minimal transaction logs and active capsules in MongoDB and Redis without maintaining persistent identity trails.
+The platform is intended for students and developers learning classical NLP workflows, providing a clean, self-contained educational toolkit. Its modular architecture supports future extensions such as additional language processors, custom tokenizers, and live API bindings.
 
 ---
 
-## EchoCortex-Intelligence
+## 4. Anomkorx
 
-EchoCortex-Intelligence is an institutional-grade decentralized intelligence platform and automated second brain designed to capture and index verbal meeting inputs. The system intercepts transient conversational flows via the MediaRecorder API, using Whisper speech-to-text models to generate structured transcripts. A machine learning pipeline powered by Sentence Transformers vectorizes text snippets, which are subsequently indexed in MongoDB Atlas and Supabase PostgreSQL. To handle network offline states, the platform includes a local-first memory fallback system that caches logs and bypasses database calls using validation checks. The user interface implements the high-contrast Obsidian Stark design system, utilizing Three.js to render interactive 3D neural lattices and Framer Motion for dashboard transitions. Security and compliance are enforced through explicit consent workflows that allow users to redact transcripts and purge records completely from vector indices. This platform serves remote teams by converting meetings into permanent, searchable knowledge maps.
+Anomkorx is an AI-driven Network Intrusion Detection System (IDS) and SIEM/SOAR platform designed to detect anomalous network traffic, ingest security alerts, correlate incidents, and stream live telemetry. It addresses the inability of signature-only IDS tools to catch zero-day attacks by providing unsupervised ML anomaly scoring alongside Snort 3 ingestion for security analysts and SOC operators.
 
----
+The frontend is developed using React 19, Vite, Tailwind CSS (`tailwindcss@^3.4.19`), React Router, Recharts (`AnomalyChart.jsx`), and Lucide icons (`IncidentTable.jsx`, `AlertsPage.jsx`, `IncidentsPage.jsx`). The visual system incorporates a dark SOC-oriented dashboard with sidebar/header navigation to deliver a consistent experience across desktop and mobile browsers.
 
-## ARgorithm-LearningSuite
+The application's core functionality includes real-time and batch network anomaly detection, Snort 3 alert ingestion, live WebSocket telemetry streaming (`/ws/analyze`), and incident triage. These modules enable analysts to monitor suspicious IPs, inspect anomaly charts, and manage security incidents in real time.
 
-ARgorithm is a production-ready augmented reality educational platform designed to transform abstract computer science concepts into immersive, interactive three-dimensional experiences. Developed to overcome the limitations of traditional algorithm teaching methods, the application enables students to visualize sorting, searching, graph traversal, and dynamic programming algorithms as animated 3D structures anchored within their physical environment using markerless augmented reality. The system is built as a native Android application using Kotlin and Jetpack Compose, with Google's ARCore and Sceneview/Filament powering real-time spatial rendering and interaction. Its architecture follows a clean, multi-layered design consisting of presentation, domain, and data layers, complemented by a Node.js and Express backend integrated with MongoDB Atlas and Room SQLite for offline-first data persistence. The platform supports interactive features such as step-by-step algorithm execution, code tracing, telemetry monitoring, quizzes, leaderboards, and personalized learning progress tracking. Users can manipulate virtual structures through intuitive gestures, inspect algorithm states from multiple perspectives, and dynamically control simulation playback. By combining augmented reality, modern mobile development, and cloud-based learning services, ARgorithm bridges the gap between theoretical computer science and experiential learning, providing students and educators with a powerful and engaging platform for understanding complex algorithms and data structures.
+The backend architecture utilizes Python FastAPI (`back-end/api/main.py`) alongside asynchronous background workers (`analysis-worker`, `soar-worker`, `snort-bridge`). Data is managed through dual-database persistence in PostgreSQL (`init.sql`) and MongoDB, paired with Kafka, Redis, and Elasticsearch for event streaming and indexing. Scikit-Learn (`IsolationForest` and `scaler.joblib`) provides unsupervised ML anomaly detection.
 
----
+The system incorporates JWT authentication (`/token`, `/users/`), role-based access control (RBAC), and analyst-level route guards (`allow_analyst`) to protect SOC operations. Performance is optimized through asynchronous workers, distributed streaming, and Docker Compose orchestration.
 
-## CodeSight-DeveloperToolkit
-
-CodeSight-DeveloperToolkit is an automatic code-to-diagram generator with semantic reasoning built at the intersection of computer vision and natural language processing. The Python-based backend parses source code into a language-agnostic Semantic Intermediate Representation, which is subsequently mapped to graphs representing architectural dependencies. These graphs are rendered into interactive UML and system diagrams using Graphviz and D3 on a React-based front-end interface. The core innovation lies in the platform's ability to explain the structural architecture in clear technical language and analyze diagram layout structures to flag design conflicts. Beyond simple visualization, the system explores a bidirectional workflow where editing diagrams on the UI translates back to refactoring recommendations. It operates with standard Docker setups and CI/CD pipelines to evaluate code quality, providing software engineers and system architects with an explainable code intelligence dashboard rather than standard static documentation.
+The platform is intended for SOC operators, security analysts, and cybersecurity researchers, providing unified threat scoring and human-in-the-loop triage. Its modular architecture supports future extensions such as automated SOAR containment playbooks and additional ML detectors.
 
 ---
 
-## IntelliCredit-RiskEngine
+## 5. walmerklx
 
-IntelliCredit-RiskEngine is an enterprise AI corporate credit intelligence platform designed to automate and explain credit risk assessments for financial institutions. The frontend client is built in React 18 using TypeScript, Tailwind CSS, and Recharts, delivering data visualizations of financial stability metrics. The intelligence layer runs statistical credit risk models, cash flow velocity calculations, and time-series forecasting algorithms. The application features an intake portal, credit dashboards, a management DNA profiling analyzer, and an economic sentiment dashboard. Credit analysts can model risk vectors using an interactive scenario simulator, a financial stability radar, and explainable AI modules. The system architecture enforces secure document ingestion, transaction audit logs, and data encryption ready for institutional deployment. The application functions as a credit analytics prototype, providing deep risk visibility to underwriters evaluating corporate profiles.
+walmerklx is a zero-trust cryptographic security framework and desktop console designed to govern autonomous AI agent swarms. It addresses the chain-of-custody and ambient-credential risks of multi-agent systems by providing workload identity, decentralized information-flow control (DIFC), and a hashed audit ledger for security engineers and agent governance researchers.
 
----
+The frontend is developed using Electron and React (`SOFTWARES/WalmerklxClient`) with 14 operational screens covering setup, overview, agents, topology, connections, policy, identity, attacks, provenance, SOAR, configuration, audit, diagnostics, and settings. The visual system incorporates a dark/light liquid-glass theme with slate/steel-blue palettes and crimson security accents for desktop environments.
 
-## Dextra
+The application's core functionality includes cryptographic workload identity, DIFC policy evaluation, DLP/prompt-injection guardrails, and SOAR containment/attack simulation. These modules enable operators to inspect agent topology, enforce tool-clearance policies, and review Merkle-DAG provenance.
 
-Dextra is a touchless desktop pointer control system and configurations dashboard that translates computer vision tracking and spoken commands into OS-level mouse and keyboard actions. The system is split into eight specialized Python background modules running as daemon threads, using Google's MediaPipe Hands for 3D landmark coordinates and OpenCV to process live webcam streams. To eliminate cursor jitter from hand tremors, the gesture engine runs coordinates through a multi-frame moving average smoothing buffer before calling PyAutoGUI to execute system actions. Spoken commands are captured via background threads using Hugging Face sounddevice libraries and transcribed locally using a quantized OpenAI Whisper model to protect user privacy. The configurations GUI is built as a React Single Page Application (SPA) styled with high-fidelity analytics cards, communicating over WebSockets with a FastAPI server to stream camera frames and transcription logs. It provides users with a touchless, zero-latency desktop controller.
+The backend architecture utilizes a FastAPI security sidecar (port 8002) and a Google ADK multi-agent playground (port 8000). Data is managed through SQLite and MongoDB for provenance and audit ledgers, with WebAssembly sandboxing and loop/rate-limit controls providing runtime isolation.
 
----
+The system incorporates capability validation, secrecy/integrity labels, trust scoring, revocation checks, and tamper-evident hashed audit logs to enforce zero-trust boundaries across agent-to-agent and agent-to-tool calls.
 
-## Chronicle-Archive-Vault
-
-Chronicle-Archive-Vault is a premium, client-offline personal scheduler, calendar database, and task manager designed to prioritize user privacy and zero telemetry. The application is built on a React 19 and TypeScript core, utilizing Vite for fast, hot-reloading compilation and Tailwind CSS v4 for dynamic design configurations. Data mutations are processed entirely in-memory using React Context state wrappers, storing records strictly within the client's isolated browser sandbox via the localStorage API. The tool includes a custom Service Worker compiled from scratch to conform to strict Progressive Web App (PWA) guidelines, enabling direct installation and offline caching on mobile devices. Visual elements implement a dark glassmorphic design language with responsive horizontal touch grids, Pomodoro focus blocks, and interactive modals. The system supports multi-locale translation across six languages, providing users with a fast, private, and local-first personal productivity planner.
+The platform is intended for security engineering, agent governance research, and local laboratory demonstrations, providing verifiable observability and policy enforcement. Its modular architecture supports future extensions such as distributed cloud sidecars and custom policy plugins.
 
 ---
 
-## ScholarAI-LearningPlatform
+## 6. UNIMESHZK
 
-ScholarAI-LearningPlatform is an AI-powered learning management system designed to deliver personalized education pathways and academic dashboards. The application uses a React client on Vite with TypeScript, alongside an Express and Node.js backend mapping data collections in MongoDB via Mongoose. The platform integrates generative AI tutors to respond to query threads and create summaries of uploaded class documents. An adaptive assessment engine evaluates student performance, displaying progress metrics to educators on dashboards built with Recharts. Data flows are structured to process analytics logs in background queues, ensuring that main transaction requests remain responsive. Security is maintained through access permission matrices, secure token authentication, and data encryption at rest. The full-stack system provides educational institutions with a scalable, AI-assisted learning platform.
+UNIMESHZK is a cross-platform mobile safety and mutual-assistance platform designed to help people discover and assist nearby peers while limiting disclosure of personal and location data. It addresses personal safety and emergency coordination challenges by providing privacy-preserving proximity matching and real-time peer communication for individuals seeking or offering local assistance.
 
----
+The frontend is developed using React Native (`0.86`) for Android and iOS clients, paired with a Vite-powered public landing page. The visual system incorporates a safety-focused mobile UI with clear emergency controls and responsive layouts across mobile and web devices.
 
-## ScholarAI-AcademicAssistant
+The application's core functionality includes privacy-aware proximity discovery, short-lived trust capsules, timed safety journeys/guards, and emergency tools (fake-call support, hazard reporting, emergency contacts, and offline emergency actions). These modules enable requesters and nearby responders to coordinate safely without exposing persistent identity or exact location trails.
 
-ScholarAI-AcademicAssistant is a document search tool and research helper built using Retrieval-Augmented Generation. The backend is written in FastAPI, processing PDF documents using PyPDF and PyMuPDF libraries to extract text structures and handle multi-column layouts. Extracted document segments are converted into semantic vector embeddings and stored in a local ChromaDB instance, with MongoDB serving as the primary metadata store. The API server utilizes an asynchronous Redis worker queue running ARQ to offload CPU-intensive OCR text parsing and vectorization steps. The frontend client is built with React, Vite, and Tailwind CSS, connecting to the backend via JWT-secured sessions. Researchers can upload academic files, query documents in natural language, and retrieve responses compiled with contextual citations. It serves university users as an intelligent RAG assistant.
+The backend architecture utilizes TypeScript and Fastify 5 with REST and WebSocket signaling services. Data is managed through MongoDB, supporting structured lifecycle event logging and capsule management, while cryptographic device identity and BCH-based spatial matching concepts power privacy-preserving discovery.
 
----
+The system incorporates temporary cryptographic authorization, selective disclosure, and auditable lifecycle events to protect user privacy and discourage fraudulent behavior.
 
-## AegisTrack-Platform
-
-AegisTrack-Platform is a consent-based device monitoring, multi-device management, and real-time communication platform built to solve privacy concerns in mobile tracking environments. The platform departs from silent tracking tools by enforcing a zero-trust consent lifecycle where telemetry metrics cannot be ingested unless a cryptographically verified consent token is active. The backend is written in Python Flask with MongoDB as the data tier, using JWT authentication, Fernet cryptography for encrypting database records, and Gunicorn as the production server. On the client side, a multi-portal frontend built with vanilla HTML, CSS, and modern JavaScript utilizes Leaflet mapping libraries for spatial visualizers and connects via WebSockets to synchronize chats and coordinates. The system supports distinct roles for administrative operators and device owners, enabling owners to temporarily suspend tracking, view current session parameters, or completely revoke permissions at any time. Furthermore, the platform integrates an AI fleet assistant powered by Groq and Gemini API services to query fleet metrics and automate report generation. It serves as a regulatory-compliant spatial tracking solution.
+The platform is intended for individuals needing timely local assistance and nearby responders, providing practical personal safety workflows. Its modular architecture supports future extensions such as broader municipal emergency integrations and offline mesh relays.
 
 ---
 
-## Veltrio.Suite
+## 7. Acktelmx
 
-Veltrio.Suite is an AI-powered communication hub designed to perform real-time, context-aware translation and deep sentiment analysis on text strings. Built with a React client on Vite and a Node.js/Express backend, the platform uses MongoDB to persist user history and profiles. The system features a translation process powered by the Gemini API, going beyond simple literal conversion to evaluate the sentiment and context of conversations. The interface features a floating AI companion, an advanced command palette shortcut, and dynamic theming variables configured in Tailwind CSS. The system utilizes JSON Web Tokens and role-based permissions to secure API routes, while testing is managed via Cypress for end-to-end user flows and Vitest for unit validation. The platform provides international businesses and multilingual customer support teams with a real-time translation portal.
+Acktelmx is a consent-first GPS telemetry, real-time WebSocket monitoring, and multi-portal device tracking platform designed to give device owners explicit control over location sharing. It addresses privacy concerns in silent tracking tools by providing tokenized opt-in enrollment and immediate consent revocation for tracking operators and device owners.
 
----
+The frontend is developed using a static HTML5/CSS3 Progressive Web App (PWA) with separate Operator and Device Owner portals (`frontend/operator/`, `frontend/owner/`, `frontend/enrollment/`) plus a JavaFX 17 desktop dashboard (`AcktelmxDashboard.java`). The visual system incorporates custom CSS3 styling, a PWA manifest (`manifest.json`), and a service worker (`sw.js`) across desktop and mobile devices.
 
-## NutriGuard
+The application's core functionality includes tokenized tracking requests (link/QR), live GPS coordinate ingestion, circular Haversine geofencing with breach alerts, and an encrypted operator vault (`/vault/<module>`). These modules enable operators to monitor live coordinates over `/ws` while device owners can inspect or revoke consent at any time.
 
-NutriGuard is an AI-powered nutrition tracker and disease-aware health management web application built to deliver personalized dietary guidance. The platform utilizes React, Vite, and TypeScript on the frontend, with an Express and Node.js backend connecting to a MongoDB Atlas cluster. The system logs meals from images or text inputs, calling Groq's Llama 3 models to analyze food items, compute macro splits, and validate meals against disease profiles. The AI engine flags dietary risks for patients managing diabetes, hypertension, and obesity, generating warnings and personalized nutritional advice. The application includes medication logs, water hydration trackers, and an interactive chatbot for dietary questions. The backend manages database models using Mongoose, enforcing schema validation and custom error middleware. This application serves as a chronic disease management prototype, combining generative AI with medical validation rules.
+The backend architecture utilizes Python `3.11.8` and Flask `2.3.3` with Flask-Sock (`/ws`) to handle REST and WebSocket telemetry. Data is managed through MongoDB (`acktelmx`), including an immutable `consent_audit_logs` collection, while Groq AI proxy and SMTP/Twilio/SMS services provide AI assistance and notifications.
 
----
+The system incorporates dual-role JWT authentication (`OPERATOR` and `DEVICE_OWNER`), dedicated route guards, and Fernet symmetric encryption for sensitive operator records.
 
-## GitConfigMaster-Toolkit
-
-GitConfigMaster-Toolkit is a cinematic, gamified learning platform built with React, TypeScript, and Vite to help developers master Git configurations. The application guides users through configuration scopes, command hierarchies, staging pipelines, and conflict resolutions within an interactive terminal sandbox. The state management flow uses sessionStorage serialization to store user levels, XP, badge libraries, and active campaign progress. Visual components include an interactive scope visualizer, a cheatsheet lookup, a diagnostics HUD, and a Conflict Reactor game that tests merging skills under pressure. Custom UI sounds are synthesized programmatically via the Web Audio API to provide immediate interface feedback without asset overhead. The styling engine utilizes Tailwind CSS tokens and custom CSS variables to create a dark cyberpunk aesthetic. The resulting client-only architecture provides a zero-latency learning environment that runs completely within the browser tab.
+The platform is intended for fleet operators and device owners requiring regulatory-compliant, consent-driven spatial tracking. Its modular architecture supports future extensions such as automated CI/CD test suites and additional notification channels.
 
 ---
 
-## CodeChallenge-Pro
+## 8. Paskrypan
 
-CodeChallenge-Pro is a gamified competitive programming environment and developer forum developed as an internship project at Prodigy Infotech. The web application is engineered entirely on the client side using vanilla HTML5, CSS3, and ES6 JavaScript, storing state, solutions, XP logs, and streaks inside the browser's LocalStorage. The interface is designed around visual ergonomics, featuring collapsible sidebars, glassmorphic cards, and a dark theme. The coding area uses a custom line-number synchronization script that aligns scroll offsets between the input textarea and the line columns, preventing layout drift during code wraps. The application features a mock compilation feed that simulates terminal output and checks test cases dynamically. Additionally, the platform integrates a markdown-based forum utilizing sessionStorage to cache post data, search threads, and manage upvotes. This project illustrates the potential of client-side JavaScript to deliver responsive, interactive IDEs without backend compiler runtimes.
+Paskrypan is a browser-based password security application developed during an Adaovi cybersecurity internship to help users evaluate password strength and check breach exposure privately. It addresses credential hygiene risks by providing client-side entropy/crack-time estimation, cryptographic password generation, and k-anonymity breach lookups for individual users, students, and developers.
 
----
+The frontend is developed using vanilla HTML5, CSS3, and JavaScript (ES6+) with browser APIs. The visual system incorporates a clean, responsive static web interface that runs directly in any modern desktop or mobile browser without a build step.
 
-## Arcade
+The application's core functionality includes password strength and entropy analysis, approximate crack-time estimation, guaranteed-category random password generation, and Have I Been Pwned (HIBP) breach checking. These modules enable users to test, generate, and copy strong passwords locally.
 
-Arcade is a zero-dependency, lightweight web gaming portal styled with a cyberpunk retro-synth visual theme and featuring six unique local multiplayer arenas. The platform hosts Tic-Tac-Toe, Dots & Boxes, Neon Dice Race, Cyber Maze Memory, Neon Reflex, and Cyber Type Battle games without utilizing build configurations or framework runtimes. Communication across independent HTML documents is handled via sessionStorage serialization, converting configuration datasets, custom player structures, and scoreboard metrics into JSON strings. Visually, the portal utilizes a custom confetti particle engine drawing on HTML5 canvas layers, scanline gradients, and box-shadow glows defined by vanilla CSS variables for dynamic dark themes. Real-time audio is synthesized on the fly via a custom oscillator-based AudioSynthesizer class referencing the browser's Web Audio API to generate sound effects without loading heavy media assets. The codebase implements grid search algorithms and path generators while strictly locking inputs during turn changes to prevent race conditions or overlapping render events. It delivers a fast-loading, local-first interactive arcade space.
+The architecture is 100% client-side with no backend server or database required. External integration is limited to HIBP Pwned Passwords range queries using a SHA-1 prefix.
 
----
+The system incorporates `window.crypto.getRandomValues` for cryptographic randomness and HIBP k-anonymity range lookup so the full password is never transmitted over the network.
 
-## ImageStudio-Toolkit
-
-ImageStudio-Toolkit is a client-side image editing and file size optimization platform designed to operate entirely within the browser memory context. The application is built on a vanilla foundation of HTML5, CSS3, and ES6 JavaScript, using HTML5 Canvas APIs for image processing loops. The system avoids server-side assets by utilizing temporary Blob URLs, strictly executing memory revocation calls to prevent browser crashes during extended sessions. Core capabilities include center-aligned crop ratios, precision rotation filters, brightness adjustments, and a target-size JPEG compressor. The compressor uses an asynchronous binary search algorithm to repeatedly compress images in memory, adjusting quality parameters until the file fits the user's limit. The UI utilizes a premium glassmorphism design system to render image previews, control panels, and drag-to-pan interfaces. It provides creators with a fast, zero-latency, and privacy-respecting editing utility.
+The platform is intended for individual users, students, and cybersecurity learners, providing a fast, privacy-preserving credential hygiene utility. Its static architecture supports easy hosting on any web server or local filesystem.
 
 ---
 
-## FinTrack-Pro
+## 9. VigilCage
 
-FinTrack-Pro is a local-first financial visualizer and personal budgeting web application designed to run entirely within the user's browser sandbox. The client application is built on modern HTML5, CSS3, and vanilla ES6 JavaScript, bypassing heavy frameworks to keep the payload size under fifty kilobytes. User transaction histories, budgeting targets, and system preferences are stored on the client disk using the LocalStorage API, ensuring absolute data privacy. Visual metrics, spending indicators, and category progress bars are rendered using a glassmorphic CSS custom property layout that updates dynamically through a centralized rendering loop. Users can sort transactions, change currency configurations, and generate high-fidelity PNG reports locally using html2canvas overlays. By isolating code execution to the client device, FinTrack Pro eliminates network tracking vectors and database breach vulnerabilities. It offers individuals a highly secure, privacy-respecting personal ledger tool.
+VigilCage is a sandboxed, self-limiting endpoint capture, blue-team remediation, and automated verification toolkit built with Python 3.10+ for isolated Windows virtual machines. It addresses the need for safe, repeatable defensive cybersecurity labs by providing controlled telemetry capture and deterministic remediation playbooks for blue-team analysts and learners.
 
----
+The interface is a Python-based CLI and lab automation workflow designed for isolated Windows VM environments. It structures capture, remediation, and verification steps into clear, auditable terminal outputs.
 
-## Luminix-ExperiencePlatform
+The application's core functionality includes volatile endpoint state capture, running process and network artifact collection, deterministic threat remediation, and automated post-remediation verification checks. These modules enable analysts to practice endpoint forensics and confirm system integrity safely.
 
-Luminix-ExperiencePlatform is a lightweight embedded database and NoSQL JSON document store written in C99. The database kernel is designed for resource-constrained environments and high-performance microservices, utilizing custom memory pool allocators to prevent heap fragmentation. The engine provides robust ACID transaction management through a Write-Ahead Log, custom page buffers, multi-version concurrency control, and index layouts. The platform supports structured data mapping alongside unstructured JSON document storage, executing queries via a custom SQL-like recursive descent parser. An interactive command-line interface, written in C, allows administrators to perform hot backups, physical snapshots, and manage users. The system compiles using standard GCC and GNU Make tools with zero external dependencies, providing developer libraries with low latency and runtime overhead. It offers an efficient alternative to traditional heavy database servers.
+The backend architecture utilizes Python 3.10+ standard and Windows-compatible system libraries with strict self-limiting execution guardrails to prevent unintended host impact. Data is stored as local forensic artifacts and verification logs.
 
----
+The system incorporates strict sandboxing boundaries and non-destructive verification checks to ensure lab safety.
 
-## PasswordGuard-Security
-
-PasswordGuard-Security is a zero-knowledge password strength analyzer, cryptographically secure generator, and breach detection utility. The client application is built with vanilla HTML5, CSS3, and ES6 JavaScript, executing calculations locally to preserve credentials privacy. Password strength and crack times are calculated in real-time, and data breach validation is handled using the HaveIBeenPwned API via K-Anonymity protocols. The system computes SHA-1 hashes of inputs, sending only the first five characters of the hash to HIBP to verify breaches without disclosing credentials. Cryptographically secure random values are generated via the browser's Web Crypto API, supporting character constraints and temporary session logs of generated passwords. The UI features a dark theme built on CSS variables, complete with input validation and debounced query handlers. The application provides users with a zero-knowledge credential evaluation tool.
+The platform is intended for blue-team analysts, cybersecurity interns, and lab researchers, providing an auditable endpoint forensics workflow. Its modular Python structure supports future extensions such as additional remediation playbooks and SIEM export formats.
 
 ---
 
-## ChronoTimer-Utility
+## 10. Facivestx
 
-ChronoTimer-Utility is a client-side productivity timing application incorporating a centisecond stopwatch, countdown timer, and Pomodoro focus manager. The interface utilizes CSS variables to define a glassmorphic visual system featuring ambient glow filters, bottom drawer sheets, and responsive layouts for mobile and desktop screens. The core engine is built using vanilla ES6 JavaScript modules that interface with the browser's requestAnimationFrame loops to maintain clock accuracy, bypassing typical timing drifts. Real-time alarms and transition sweeps are generated locally via a custom oscillator synthesis class using the Web Audio API, minimizing asset dependencies and load times. The application stores user settings, active timer states, and interval logs using the LocalStorage API, enforcing clean data sanitization to block script injection. A global event handler captures custom keyboard hotkeys, and the layout features SVG stroke-dashoffset transitions for the circular progress bars. It offers productivity users a fast, offline-first timing tool.
+Facivestx is an offline-first EdgeAI biometric identity verification and workforce attendance platform developed for NHAI Innovation Hackathon 7.0. It addresses proxy attendance and connectivity drops at remote highway construction sites by providing client-side facial recognition and liveness verification for field supervisors, site administrators, and workforce operators.
 
----
+The frontend is developed using React 19, Vite 8, Tailwind CSS `4.3.0`, `react-webcam`, `react-leaflet`, and `i18next`, packaged as an installable PWA (`vite-plugin-pwa`). The visual system incorporates a responsive, multi-language interface across mobile tablets and desktop browsers.
 
-## FlappyBird-GameEngine
+The application's core functionality includes zero-network facial biometric verification (MediaPipe and `@vladmandic/face-api`), IndexedDB (`idb`) offline caching, multi-site geofencing, and PDF/Excel reporting. These modules enable supervisors to capture attendance offline and sync automatically when connectivity returns.
 
-FlappyBird-GameEngine is a cross-platform mobile and web application featuring a hand-crafted physics engine built in vanilla ES6 JavaScript. The application uses a class-based object-oriented structure that coordinates a game loop powered by requestAnimationFrame and executes AABB collision detection. Real-time sound effects and level alarms are synthesized dynamically via oscillator controls referencing the Web Audio API, avoiding heavy network audio assets. The application is packaged for Android using Capacitor.js, syncing static web pages to native WebView shells to generate signed release APK packages. The UI is styled with custom CSS variables to handle light/dark schemes, motion-reduction triggers, and responsive layout scaling across different viewport ratios. Score histories, unlock statistics, and custom speeds are saved locally in the browser storage, while the slow-motion level transitions adjust physics constants dynamically. It serves as an optimized, cross-platform demonstration of native web engineering.
+The backend architecture utilizes NestJS 11 (`backend/`) and a Python FastAPI biometrics microservice (`biometrics_service/`). Data is managed through dual-database persistence in PostgreSQL (Prisma `7.8.0`) and MongoDB (Mongoose `9.6.3`), with Socket.io for real-time updates and Groq SDK / Cloudinary for analytics and media.
 
----
+The system incorporates anti-spoofing (`antispoof.py`), PPE detection (`ppe_detector.py`), trust scoring (`trust_engine.py`), and risk analysis (`risk_engine.py`) to prevent identity fraud.
 
-## TextInsight-NLP
-
-TextInsight-NLP is an object-oriented Python text analytics library and REST API pipeline designed to scale unstructured text processing. The library utilizes a modular pipeline pattern where documents pass through cleaning, tokenization, POS tagging, and analysis processors. Underlying computations are powered by NLTK for tokenization, TextBlob for subjectivity and polarity sentiment mapping, and Scikit-learn for TF-IDF keyword clustering. The analysis engine calculates readability indices and discovers text topics, returning results in a structured dataclass format. The package includes a REST API wrapper written in FastAPI, allowing developers to deploy the pipeline as a scalable web service. The codebase is tested using Pytest to verify string normalization and sentiment thresholds, providing data scientists and researchers with a production-grade NLP pipeline tool.
+The platform is intended for remote infrastructure and construction teams, providing tamper-proof, offline-capable biometric attendance. Its modular microservice architecture supports future extensions such as hardware turnstile integrations.
 
 ---
 
-## ChronoSync-TaskManager
+## 11. Fenceminuq
 
-ChronoSync-TaskManager is a deterministic, offline-first event replay engine and collaborative task manager built in Java. Rather than updating database tables dynamically, the system relies on an event sourcing design pattern where application state is reconstructed by replaying immutable events from an append-only store. This approach provides developers with time-travel debugging capabilities, historical audit records, and conflict-free offline synchronization across client terminals. The core architecture is modular, separating the event store, replay engine, sync controllers, and REST endpoints written in Spring Boot. It uses Docker containerization to coordinate persistent data stores and local cache workers. Sync synchronization is handled using state snapshots to improve recovery speed, combined with conflict resolution rules that prevent silent data overwrites during merge events. The system serves as a deterministic backend utility for collaborative environments, providing complete traceability and data consistency under unstable network settings.
+Fenceminuq is a multi-tenant biometric workforce intelligence and geofenced attendance platform built with NestJS, React, and Python FastAPI. It addresses enterprise attendance verification and location compliance by combining facial biometric matching with geofenced check-in validation for HR teams and operations managers.
 
----
+The frontend is developed using React (`frontend/`), providing attendance dashboards, anomaly alerts, and workforce reporting views across desktop and mobile browsers.
 
-## ProjectSphere-CollaborationHub
+The application's core functionality includes geofenced boundary validation, live facial biometric check-in, shift schedule management, and real-time attendance analytics. These modules enable employees to check in securely while supervisors monitor compliance.
 
-ProjectSphere-CollaborationHub is a multi-tenant project management and team collaboration web application designed for agile development teams. The full-stack platform uses a React frontend client coupled with a Node.js and Express backend server, persisting data in MongoDB. Real-time updates and active event broadcasting are coordinated using Socket.io, allowing team members to sync kanban task states instantly. The SaaS architecture implements JWT authentication and workspace-level data filters to ensure strict tenant isolation across projects. The application supports user role assignments (owner, admin, member), project lifecycle boards, activity timeline logs, and basic productivity metrics. System files are organized into decoupled frontend and backend source trees to ensure clean separation of concerns and maintainability. The project offers small teams a lightweight, real-time collaboration workspace.
+The backend architecture utilizes a NestJS API gateway (`backend/`) and a Python FastAPI facial recognition microservice (`biometrics_service/`). The NestJS gateway orchestrates multi-tenant organization rules and attendance logs while routing biometric frames to FastAPI.
 
----
+The system incorporates multi-tenant isolation, liveness verification, and role-based access controls to protect biometric and attendance records.
 
-## AttendFlow-Workforce
-
-AttendFlow-Workforce is a three-tier attendance tracking platform featuring a dark-themed grey, silver, and gold presentation tier built with AngularJS. The backend is written in Java using servlet mappings and direct JDBC queries with prepared SQL statements on a MySQL database, deploying onto an Apache Tomcat server. To guarantee data consistency, the backend executes deletion and insert commands in atomic, transaction-safe database sessions configured with strict UNIQUE constraints on student records. The system avoids timezone date offsets and off-by-one errors by managing timestamps as standardized string representations in a YYYY-MM-DD format, bridging client-server differences. The frontend dashboard includes real-time counters and filter systems to track roster size and submit batch state changes in single network requests. Access controls are handled at the servlet layer via custom authentication filters that reject unauthorized transactions. The architecture balances strict ACID transaction compliance with a glare-reducing, responsive UI layout, providing institutions with a reliable attendance logging platform.
+The platform is intended for enterprise HR and operations teams, providing accurate, fraud-resistant workforce attendance tracking. Its decoupled service architecture supports future extensions such as payroll integrations.
 
 ---
 
-## QueueFlow-Manager
+## 12. Argovisum
 
-QueueFlow-Manager is a memory-efficient waiting list and priority seat management platform written in C99/C11. The application is designed to operate on minimal hardware resources, using binary files for flat-file database storage of bookings and waitlist states. The system features a priority-based queuing algorithm that automatically sorts VIP passengers ahead of standard bookings within custom queue structs. Additionally, the engine automatically assigns the next available seat and exports database records into standard CSV sheets. For deployment on static hosting platforms like GitHub Pages, the repository includes a web simulator built on HTML5, CSS3, and vanilla JavaScript that mocks the C execution. The system represents a systems-level console application, demonstrating structured memory-safe programming patterns for hospitality and transportation domains.
+Argovisum is a Mixed Reality (AR) algorithm visualizer and gamified computer science learning platform developed by Team IDIAN FUTURE. It addresses the abstract nature of algorithms by projecting interactive 3D representations into physical space alongside synchronized code tracing for computer science students and educators.
 
----
+The frontend is developed using native Android Kotlin (`2.2.10`), Jetpack Compose, and SceneView AR (`2.2.1`) / ARCore (`:app`), plus a Kotlin Multiplatform shared module (`:shared`) and a static conceptual landing page (`landing-page/`).
 
-## Zorynth-Radar
+The application's core functionality includes markerless 3D AR algorithm visualization, step-by-step code tracing with Big-O formula overlays, an interactive code sandbox, and gamified quizzes with XP, levels, and tiered badges. These modules enable learners to manipulate 3D data structures in physical space and track study progress.
 
-Zorynth-Radar is an operations console and weather forecasting platform built on a React client and an Express.js backend. The application retrieves meteorological metrics from the OpenWeather API, including real-time conditions, 5-day forecasts, air quality index data, and UV ratings. The system persists data in MongoDB, logging saved user locations, custom alert configurations, and historical weather snapshot records. The console features a smart alerts engine that checks thresholds (temperature, wind, and AQI) and triggers notifications, combined with a data exporter that generates PDF reports. User sessions are secured using JWT authentication, and database calls are managed using Mongoose schemas. The application operates as a meteorological intelligence dashboard, providing weather operations desks with real-time analytics, PDF reports, and alert configurations.
+The backend architecture utilizes Node.js, Express (`4.19.2`), and MongoDB (`Mongoose 8.4.1`) in `server/`. Offline-first persistence on Android is handled via Room (`AppDatabase`) and WorkManager (`SessionSyncWorker`) with Hilt and Retrofit.
 
----
+The system incorporates JWT authentication middleware and structured repository/use-case layers to secure user progress and leaderboard data.
 
-## AegisTrack-Mobile
-
-AegisTrack-Mobile is a standalone desktop console and geographic coordinate simulation utility developed for tracking mobile fleet assets and managing recovery requests. The software is constructed in Java using the Abstract Window Toolkit and Swing libraries for client-side graphic layouts, ensuring a zero-dependency runtime on local workstation systems. The core application logic revolves around a single-threaded simulation loop that generates high-precision latitude and longitude coordinates based on a localized, pseudo-random distribution. Security checks are enforced via hardcoded API token validation routines, while input safety is handled through strict regular expression filters that scrub input numbers to block injection and overflow attempts. High-throughput telemetry coordinates are cached using a Redis telemetry pipeline that buffers data streams to prevent performance degradation on relational databases like PostgreSQL. While the system operates as a lightweight local console, it outlines database schemas for lost report logs and coordinate histories. This utility functions as a tracking workstation proof of concept, illustrating clean separation between graphics and mathematical simulation.
+The platform is intended for computer science students and educators, bridging theoretical algorithms with spatial, experiential learning. Its KMP shared module supports future extensions to iOS and additional algorithm packs.
 
 ---
 
-## HostelSphere-Management
+## 13. Scholmsai
 
-HostelSphere-Management is a local client-server desktop GUI application designed to manage university hostel operations, registers, and outpass requests. The application is written in Python, using the native Tkinter framework for rapid GUI rendering on local administrative machines with zero runtime footprint. The client connects directly to a MySQL database server via network sockets, executing parameterized SQL queries to enforce security-critical access roles. The platform manages hosteller registrations, attendance marking, birthday alerts, and outpass authorization queues between students and wardens. The outpass workflow is designed as a direct transactional sequence where request states transition dynamically from pending to warden approval. To simulate layouts on web interfaces, the repository includes a lightweight HTML, CSS, and JS web mockup of the dashboard controls. The software serves wardens and resident students, providing a secure, paperless hostel administrative portal.
+Scholmsai is an adaptive AI-powered learning management system (LMS) developed as a college course-end semester project. It addresses static, one-size-fits-all course delivery by providing role-based dashboards and Google Gemini-powered learning assistance tailored to student preferences for students, instructors, and administrators.
 
----
+The frontend is developed using React 19, Vite, and TypeScript, implementing separate dashboards for students, instructors, and administrators with responsive layouts across desktop and mobile browsers.
 
-## Portfolio-Legacy
+The application's core functionality includes course creation and lesson delivery, enrollment and progress tracking, adaptive AI lesson/quiz generation based on learning style and pacing preferences, and student-instructor chat. These modules enable learners to receive personalized tutoring and earn completion certificates.
 
-Portfolio-Legacy is an interactive, personal portfolio platform designed to showcase software engineering projects, skills, and academic achievements. The front-end client is built with vanilla HTML5, CSS3, and ES6 JavaScript, implementing custom canvas physics particles and navigation animations. The visual system features a high-contrast Red and Silver color scheme, responsive grid layouts, and modular sections for project portfolios. The application containerizes using a multi-stage Docker build, copying static assets to optimized Nginx web server directories configured with security headers. The code layout is organized to support future serverless API integrations for handling recruiter contact queries and tracking site analytics. The platform serves as an optimized, responsive personal homepage, providing technical recruiters and hiring managers with a lightweight resume portal that loads in milliseconds.
+The backend architecture utilizes Express and MongoDB via `dataService`, with an automatic `localStorage` fallback when the backend is unavailable. Google GenAI powers adaptive summaries, quizzes, recommendations, and voice tutoring.
 
----
+The system incorporates role-based access separation across student, instructor, and admin workflows and resilient dual-mode persistence.
 
-## TheOrionGD
-
-TheOrionGD represents the personal developer profile repository of Godfrey T R, serving as a resume catalog of skills and academic history. The page is formatted using markdown, featuring capsule renders, LinkedIn badges, and custom typing SVG graphics to show development principles. The document details proficiency in software languages including TypeScript, Python, Java, and C#, alongside frontend technologies like React and backend engines like Flask and FastAPI. It highlights spatial computing experience using Unity 3D and WebGL frameworks, listing active project repositories and dynamic commit charts. Additionally, the profile outlines a professional development roadmap focusing on AI-native architectures, scalable databases, and zero-friction user interfaces. The document operates as a personal portal, providing recruiters and collaborators with an organized directory of skills and projects.
+The platform is intended for academic courses and educational institutions, providing a self-contained, AI-assisted LMS. Its modular architecture supports future extensions such as LTI integration and expanded analytics.
 
 ---
 
-## CableSnap-AssetManager
+## 14. Scholragx
 
-CableSnap-AssetManager represents a scaffold template designed to initialize a front-end asset management application using React and Vite. The existing documentation for this repository is restricted to standard boilerplate instructions, indicating that the project is in a pre-development or initial scaffolding stage. The template sets up Hot Module Replacement using React plugins and configures basic code formatting rules utilizing ESLint inside a lightweight Node.js development loop. While the project is set up to support React compiler optimizations and code standard validation, the repository is missing specific implementations of the asset manager's features, data models, or core functionality. Consequently, detail regarding the technical architecture, target users, and outcome is limited, though the available configuration establishes a standard development environment for React. Any future development would require building out the database integration, API client routing, and frontend dashboards to support the intended asset tracking workflows.
+Scholragx is a full-stack AI academic research assistant designed for document ingestion, semantic retrieval, analysis, and RAG chat. It addresses the manual effort of reading and synthesizing academic papers by providing multi-source extraction and citation-grounded Q&A for university students and researchers.
 
----
+The frontend is developed using React, TypeScript, and Vite (`frontend/`), providing a responsive research workspace for uploading PDFs, submitting URLs, pasting text, and comparing documents.
 
-## HealthCare
+The application's core functionality includes PDF/URL/text ingestion, text chunking, session-scoped semantic search, document comparison, and RAG-based conversational chat. These modules enable researchers to query uploaded literature and receive grounded answers.
 
-HealthCare is a minimalist placeholder document representing a pre-initialization project structure in the undergraduate degree portfolio. The existing README file contains only the single primary heading `# HealthCare`, and does not document any code structures, functional components, or developer specifications. Due to this incomplete state, details regarding the project's purpose, technology stack, backend APIs, and database engines cannot be determined directly from the source repository. It can be inferred that this file was created as a stub for a healthcare-focused software utility that has not yet been implemented or documented. As a result, technical analysis of its system architecture, target users, and outcomes is restricted to this skeleton marker. Future development would involve detailing the medical use cases, data models, and API integrations required for a health-focused web platform.
+The backend architecture utilizes a Python FastAPI service behind an Express/TypeScript development gateway. Data is managed through MongoDB for document metadata and persistent ChromaDB for vector embeddings, with Groq and Google Gemini powering analysis and chat.
 
----
+The system incorporates session-scoped isolation via `X-Session-ID` headers and local/provider extraction fallbacks for reliable document processing.
 
-## System-Monitor
-
-System-Monitor is a minimalist placeholder document representing a system monitoring project within the student's portfolio. The repository's README file contains only the single heading `# System-Monitor`, indicating a skeleton state with no implementation documentation or file structural reference. Details regarding the platform's target operating systems, hardware metric integrations, telemetry charts, or notification triggers cannot be verified. It can be inferred that this file represents a stub for a system telemetry console that is in a pre-scaffolded or empty state. As a result, technical analysis of its capabilities, technology stack, and outcomes is restricted to this skeleton layout. Future development would involve implementing scripts to pull memory, CPU, and disk metrics, and designing an administrative dashboard to display real-time analytics.
+The platform is intended for students and academic researchers, reducing the time required to index and interrogate research literature. Its modular architecture supports future extensions such as user authentication and multi-user shared workspaces.
 
 ---
 
+## 15. Trifstudx
+
+Trifstudx Agent is an educational AI study coach developed as a Kaggle capstone submission for the AI Agents: Intensive Vibe Coding Capstone Project. It addresses passive study habits by turning uploaded learning materials and quiz results into a reviewable, personalized study plan for students, teachers, and parents.
+
+The frontend is developed using React for the student workspace (home, upload, document analysis, quiz setup, quiz, results, study plan, sessions) alongside a FastAPI-rendered teacher/moderator dashboard.
+
+The application's core functionality includes LLM-generated multiple-choice quizzes grounded in uploaded study material, deterministic subtopic weakness scoring, structured 7-day study plan generation, and Human-in-the-Loop (HITL) review for flagged inputs and pending plans.
+
+The backend architecture utilizes Python, Google Agent Development Kit (ADK), and FastAPI, integrating document retrieval and LLM orchestration to compose the assess-diagnose-plan learning loop.
+
+The system incorporates HITL security and plan-approval checkpoints so teachers or parents can review, request changes, or reject generated plans before delivery.
+
+The platform is intended for students and educators/parents, providing targeted practice and accountable AI study coaching. Its modular ADK architecture supports future extensions such as multi-tenant classroom deployment.
+
+---
+
+## 16. Enticlinx
+
+Enticlinx (`v6.4.7`) is a full-stack clinical AI and data platform designed for NLP entity extraction, ICD-11 semantic search, and role-based clinical workflows. It addresses manual medical coding and audit overhead by combining local vector similarity search with AI-assisted entity extraction for clinical teams, medical coders, and auditors.
+
+The frontend is developed using React 18, TypeScript, Vite 6, and Tailwind CSS 4 (`frontend/`), providing real-time WebSocket updates, analytics dashboards, and structured review views.
+
+The application's core functionality includes clinical note ingestion, medical entity extraction, local ICD-11 semantic lookup, and multi-role review and audit trails. These modules enable coders and clinicians to validate ICD-11 mappings efficiently.
+
+The backend architecture utilizes Python FastAPI (`backend/main.py`) with asynchronous job processing and Prometheus metrics (`/metrics`). Data is managed through a pre-built local FAISS vector index (`icd_index.faiss`) and NumPy embeddings (`icd_embeddings.npy`) over `icd11_codes.csv`, alongside MongoDB (`database/mongodb.py`).
+
+The system incorporates granular role-based access control across 7 clinical and administrative roles (`admin`, `doctor`, `nurse`, `auditor`, `coder`, `staff`, `patient`) and structured audit logging.
+
+The platform is intended for healthcare data administrators, medical coders, and clinical auditors, providing fast, auditable ICD-11 coding workflows. Its modular architecture supports future extensions such as HL7/FHIR EHR integrations.
+
+---
+
+## 17. Iriskredx
+
+Iriskredx is a full-stack, multi-tenant corporate credit risk intelligence and underwriting platform. It addresses fragmented loan evaluation workflows by centralizing loan intake, financial data ingestion, AI-assisted risk scoring, and scenario simulation for credit officers, underwriters, and financial institutions.
+
+The frontend is developed using React 19, TypeScript, Vite, and Tailwind CSS v4, providing interactive risk exploration, confidence meters, timeline tracking, what-if scenario simulators, and credit memo previews.
+
+The application's core functionality includes corporate loan application intake, financial/external data source ingestion, explainable risk analysis, and auditable underwriting decision recording.
+
+The backend architecture utilizes Express 4 (Node.js) to handle risk engine APIs and multi-tenant routing. Data is managed through MongoDB, with Google GenAI / Groq providing AI-assisted risk analysis and credit memo generation.
+
+The system incorporates Firebase Authentication and multi-tenant role-based access control (`super_admin`, `tenant_admin`, `underwriter`, `credit_officer`) enforced via `x-tenant-id`, `x-user-role`, and `x-user-uid` headers.
+
+The platform is intended for corporate credit teams and underwriters, providing explainable risk visibility and structured governance. Its modular architecture supports future extensions such as automated bureau integrations.
+
+---
+
+## 18. Cadenvorx
+
+Cadenvorx (`v0.1.0`) is a multi-tenant, AI-assisted engineering workspace platform designed to coordinate engineering and data-processing tasks. It addresses unstructured project tracking by combining 8-role RBAC, skill-based auto-assignment, AI agents, and a sandboxed code validation runner for engineering teams and QA reviewers.
+
+The frontend is developed using Next.js 16 (App Router), React 19, and Tailwind CSS, featuring Kanban boards (`kanban/page.tsx`), an interactive `SandboxTerminal` component, and Clerk login views.
+
+The application's core functionality includes an 8-stage task lifecycle (`TODO` to `COMPLETED`/`BLOCKED`) across 6 categories, skill-based XP progression and auto-assignment, AI triage/reassignment/documentation agents (`perceive`, `reason`, `act`), and sandboxed code validation.
+
+The backend architecture utilizes tRPC 11 (`/api/trpc/[trpc]`) and Prisma 5 on PostgreSQL, with the Vercel AI SDK powering agent workflows.
+
+The system incorporates Clerk authentication middleware (`src/middleware.ts`), multi-tenant workspace isolation, and 8-role RBAC across API procedures and routes.
+
+The platform is intended for engineering teams, QA reviewers, and workspace administrators, providing structured task governance and automated workload balancing. Its modular architecture supports future extensions such as live container sandboxes.
+
+---
+
+## 19. Ofradeskx
+
+Ofradeskx is a full-stack, multi-tenant SaaS ecosystem for university campus placements, mentorship, wellness, and AI-driven applicant tracking (ATS). It addresses fragmented campus recruiting by unifying placement drives, resume parsing, and mentorship tracking for universities, students, recruiters, and placement officers.
+
+The frontend is developed using modular web application views (`app/`) supporting distinct role-based portals for students, recruiters, placement officers, department coordinators, mentors, and interview evaluators.
+
+The application's core functionality includes automated resume parsing, candidate-to-role matching, interview scheduling, placement drive management, and student wellness/mentorship tracking.
+
+The backend architecture utilizes modular `services/` to handle multi-tenant placement logic, ATS scoring, and institutional workflows.
+
+The system incorporates multi-tenant isolation and role-based portal separation to protect student and recruiter data across institutions.
+
+The platform is intended for universities and campus career centers, providing an end-to-end placement and mentorship hub. Its modular architecture supports future extensions such as alumni networking and employer analytics.
+
+---
+
+## 20. Veltroglos
+
+Veltroglos is a browser-based AI language workspace designed for real-time text translation, sentiment analysis, speech transcription, and conversational voice interaction. It addresses literal translation gaps by pairing translation with tone, sentiment, and quality indicators for language learners, translators, and multilingual teams.
+
+The frontend is developed using React 19 and TypeScript as a single-page application, providing text, voice, translation history, project folders, file management, analytics, and configurable appearance views.
+
+The application's core functionality includes multi-language text translation with style selection, sentiment and tone analysis, speech transcription, and conversational voice mode.
+
+The backend architecture utilizes MongoDB-backed API routes designed for Vite development and Vercel deployment, while Groq services power translation, sentiment insight, and voice AI features.
+
+The system incorporates account authentication screens and workspace record persistence to organize user translation history and project files.
+
+The platform is intended for language learners, translators, and cross-language communicators, providing an all-in-one AI communication hub. Its modular architecture supports future extensions such as custom glossaries and team workspaces.
+
+---
+
+## 21. Bartexova
+
+Bartexova (`v2.0.0`) is a direct peer-to-peer skill trading and 3-pathway empowerment platform available on Web and Android. It addresses barriers to skill acquisition by enabling users to exchange skills directly without monetary intermediaries for learners and community members.
+
+The frontend is developed using a responsive web client paired with Android packaging via Capacitor 7, providing skill discovery, profile management, and session coordination views.
+
+The application's core functionality includes skill profile publishing, complementary learner matching, real-time messaging and notifications, and milestone tracking across three empowerment pathways.
+
+The backend architecture utilizes Fastify 5, MongoDB, and Socket.IO to handle REST APIs, real-time chat/session updates, and persistent user portfolios.
+
+The system incorporates user authentication and structured exchange state management to ensure reliable peer-to-peer coordination.
+
+The platform is intended for learners and skill-sharers, providing an accessible, cashless community learning ecosystem. Its cross-platform architecture supports future extensions such as verified skill badges.
+
+---
+
+## 22. Reqtracev
+
+Reqtracev is a native Android enterprise software lifecycle and bidirectional traceability platform built with Kotlin and Gradle. It addresses requirement drift in software projects by mapping high-level business requirements to technical specifications, test cases, and release artifacts for engineering and QA teams.
+
+The frontend is developed as a native Android application using Kotlin, providing structured mobile views for browsing requirements, specifications, and release coverage.
+
+The application's core functionality includes requirement-to-artifact mapping, bidirectional impact analysis (downstream to affected modules and upstream from defects), and release coverage tracking.
+
+The backend/data layer is structured within the Android application architecture to manage requirement graphs and traceability links locally.
+
+The platform is intended for engineering and QA teams, providing audit-ready traceability across release cycles. Its modular Android architecture supports future extensions such as Jira/GitHub sync.
+
+---
+
+## 23. Festnovex
+
+Festnovex is a real-time, multi-round technical event and coding competition platform designed for symposiums and hackathons. It addresses competition integrity and scoring delays by providing proctoring safeguards and live leaderboards for event organizers and participants.
+
+The frontend is developed using React (`client/`), providing role-based portals for organizers and participants, problem-set views, and live leaderboard displays.
+
+The application's core functionality includes symposium registration, multi-round problem delivery, isolated participant submission handling, proctoring checks, and real-time leaderboard updates.
+
+The backend architecture utilizes Express and MongoDB (`server/`) to manage event state, participant isolation (preventing false round completions), and submission persistence.
+
+The system incorporates role-based portal separation and submission isolation rules to protect competition fairness.
+
+The platform is intended for college symposiums and hackathon organizers, providing a reliable, real-time competition runtime. Its modular architecture supports future extensions such as automated code-execution sandboxes.
+
+---
+
+## 24. Lumikernx
+
+Lumikernx is a lightweight, pure-C embedded database management system (DBMS) with JSON persistence, indexing, and an interactive CLI. It addresses the need for a zero-dependency local database engine in Windows/MinGW-w64 environments for systems programmers and learners.
+
+The interface is a menu-driven interactive terminal CLI (`src/main.c`, `src/cli.c`) accompanied by a static HTML/CSS promotional showcase (`landing.html`).
+
+The application's core functionality includes in-memory table, record, and constraint management, custom query parsing (`src/parser.c`), indexing (`src/index.c`), transactions (`src/transaction.c`), and backup/export/import (`src/backup.c`).
+
+The backend/engine architecture is built in pure C (`lumikernx.exe`) with zero third-party runtime dependencies, using a custom JSON I/O layer (`src/json_io.c` persisting to `database.json`) and a Windows-native `SRWLOCK`/`CreateThread` `pthread.h` wrapper (`include/pthread.h`).
+
+The system incorporates a dedicated security module (`src/security.c`) and thread-safe locking primitives to protect concurrent table operations.
+
+The platform is intended for systems programming students and embedded tool builders, providing a self-contained relational-style C engine. Its modular C architecture supports future extensions such as B-tree disk paging.
+
+---
+
+## 25. Operiedgx
+
+Operiedgx is an interactive React and Express prototype for unified shop-floor intelligence, bridging edge IoT telemetry with MSME credit and underwriting decisions. It addresses the gap between factory-floor operations and bank financing by translating ESG, GST, EV, and safety signals into underwriting profiles for MSMEs and lenders.
+
+The frontend is developed using React (`src/`), providing interactive operational dashboards and underwriting workflow views.
+
+The application's core functionality includes shop-floor telemetry aggregation, MSME ESG and GST compliance tracking, EV fleet readiness monitoring, workplace safety metrics, and bank-underwriting workflows.
+
+The backend architecture utilizes Express to serve prototype APIs and coordinate telemetry-to-credit workflows, with structured project documentation maintained in `PRD.md` and `DESIGN.md`.
+
+The platform is intended for MSME operators and bank underwriters, providing unified visibility into operational health and creditworthiness. Its modular architecture supports future extensions such as live MQTT/IoT broker ingestion.
+
+---
+
+## 26. Queuslatx
+
+Queuslatx is a lightweight C-based command-line seat booking and priority waiting list management system. It addresses manual reservation tracking by using explicit pointer-based data structures (`SeatList` and `BookingQueue`) for terminal operators.
+
+The interface is an interactive 11-option terminal menu (`src/main.c`) supporting seat availability checks, booking, cancellation, editing, seating charts, and waitlist viewing.
+
+The application's core functionality includes dynamic seat inventory management via a singly linked list, VIP-prioritized FIFO waiting list promotion, passenger search, and CSV report export.
+
+The backend/engine architecture is written in pure C (`stdio.h`, `stdlib.h`, `string.h`, `stdbool.h`) with zero external dependencies, persisting state to local `.dat` files (`bookings.dat` and `waitlist.dat`).
+
+The platform is intended for terminal environments and C data-structures learners, providing a fast, compiled reservation utility. Its modular C structure supports future extensions such as multi-event schedules.
+
+---
+
+## 27. Hostelvor
+
+Hostelvor is a role-based desktop hostel management system built with Python, Tkinter, and MySQL, paired with an interactive web presentation simulator. It addresses manual hostel administration by digitizing attendance, outpass auditing, and student registration for hostellers and wardens.
+
+The frontend is developed using Python Tkinter (`app/homepage.py`, `hosteller_dashboard.py`, `warden_dashboard.py`) with a shared Slate/Indigo/Emerald palette (`gui_helper.py`), alongside a zero-dependency HTML/CSS/JS web simulator (`landing/`).
+
+The application's core functionality includes role-based login and registration, daily attendance logging (`P`, `A`, `L`), outpass request submission and warden approval/rejection (`Pending`, `Approved`, `Rejected`), and summary reporting.
+
+The backend/data layer utilizes `mysql-connector-python` connected to a local MySQL database (`gd_hms`), while the `landing/` web showcase simulates workflows using client-side mock state.
+
+The system incorporates role-based access control separating Hosteller and Warden capabilities across dedicated dashboard windows.
+
+The platform is intended for campus hostel administration and DBMS academic evaluation, providing a clean dual-surface management system. Its modular structure supports future extensions such as live web-to-MySQL API synchronization.
+
+---
+
+## 28. Timatendx
+
+Timatendx Workforce is a lightweight Java and MySQL attendance management system for marking and reviewing daily student records. It addresses duplicate attendance entries by using date-scoped batch replacement transactions for classroom and institutional administrators.
+
+The frontend is developed using static HTML, responsive CSS, and AngularJS `1.8.2` (`src/main/webapp/index.html`), providing a browser-based roster and attendance history view.
+
+The application's core functionality includes viewing a student roster, assigning `Present` or `Absent` status for a selected date, submitting the complete batch atomically, and filtering attendance history.
+
+The backend architecture utilizes Java 21, the Java Servlet API `4.0.1`, DAO classes, and JDBC persistence packaged as a Maven WAR for Apache Tomcat, backed by a MySQL 8.0-compatible database.
+
+The system incorporates database constraints and single-transaction delete-and-insert replacement logic to prevent duplicate student rows for the same date.
+
+The platform is intended for courses, classrooms, and small institutional rosters, providing a compact three-tier Java web application. Its modular DAO/Servlet structure supports future extensions such as CSV/PDF attendance exports.
+
+---
+
+## 29. Mobitraxv
+
+Mobitraxv (GODFREY — Mobile Tracking System) is a Java desktop application for public IP metadata lookup and opt-in browser geolocation. It addresses network education and consent-aware geolocation by demonstrating IPv4/IPv6 inspection without covert tracking for students and technical users.
+
+The frontend is developed using Java Swing, providing a custom desktop interface for IP input, local interface inspection, and session history viewing, paired with an opt-in OpenStreetMap/Leaflet browser workflow.
+
+The application's core functionality includes IPv4/IPv6 input validation, public network metadata retrieval via the `ipwho.is` HTTPS service, active non-loopback local interface detection, and lookup result export.
+
+The architecture is a standalone Java desktop application with no backend server, storing lookup history strictly in the active session.
+
+The system incorporates explicit user-consent boundaries for browser geolocation and clear error communication for invalid IP inputs.
+
+The platform is intended for students and technical users exploring network metadata and geolocation permissions. Its modular Swing structure supports future extensions such as DNS/WHOIS lookup tabs.
+
+---
+
+## 30. Chirogexv
+
+Chirogexv (`v2.5.3`) is a multimodal hand-gesture and voice-controlled desktop automation system ("Control Without Contact"). It addresses hands-free accessibility and spatial desktop interaction by combining webcam hand tracking and local speech-to-command processing for desktop users.
+
+The frontend is developed using React 19, Vite 8, and Three.js (`Frontend/`), providing a 3D-enhanced control dashboard for live monitoring, gesture training, voice command management, and settings customization.
+
+The application's core functionality includes real-time hand-gesture cursor control, local wake-word and voice-command recognition, custom keyboard/application shortcuts, and OS-level input automation via PyAutoGUI.
+
+The backend architecture utilizes Python and FastAPI (`python/gui_server.py`) with Pydantic v2 validation, MediaPipe (`hand_landmarker.task`) and OpenCV for vision, and PyTorch + Hugging Face `transformers` for local speech inference, storing settings in persistent JSON config.
+
+The system incorporates local-only ML inference (no cloud speech APIs) and explicit camera/microphone permission coordination.
+
+The platform is intended for Windows desktop users seeking hands-free accessibility, presentation control, or experimental multimodal interaction. Its modular Python/React architecture supports future extensions such as custom gesture macros.
+
+---
+
+## 31. Zenthmext
+
+Zenthmext is a spatial UI universal media extraction and local vault management platform. It addresses fragmented media downloading workflows by pairing a spatial React interface (`interface/`) with a Python extraction engine (`core/`) for web users.
+
+The frontend is developed using React with a high-contrast spatial UI, smooth scroll animations, and interactive media cards.
+
+The application's core functionality includes media stream parsing, universal media extraction and downloading, and local vault organization for offline playback and management.
+
+The backend architecture utilizes Python and FastAPI (`core/`) to handle media extraction requests and local vault file management.
+
+The system incorporates local vault storage so downloaded media remains under user control without external cloud dependencies.
+
+The platform is intended for users seeking a clean, spatial web workspace for media extraction and local organization. Its decoupled frontend/backend structure supports future extensions such as playlist batching.
+
+---
+
+## 32. Imapixorn
+
+Imapixorn is a zero-dependency, client-side image manipulation studio built with HTML5, CSS3, and Vanilla JavaScript. It addresses privacy concerns and upload delays in online editors by executing all image processing locally in the browser for general users and creators.
+
+The frontend is developed using Vanilla HTML5, CSS3, and ES6+ JavaScript, pairing a SaaS-style marketing landing page (`index.html`) with a split-pane Image Manipulation Studio (`app/home.html`).
+
+The application's core functionality includes drag-and-drop upload, resolution control with aspect-ratio locking, quick-crop presets (`1:1`, `4:3`, `16:9`), geometric transformations, real-time Canvas filters, and format conversion (`PNG`, `JPEG`, `WEBP`) with target file-size compression.
+
+The architecture is 100% client-side using the HTML5 `<canvas>` 2D context and `FileReader` APIs, requiring no build step, package manager, or backend server.
+
+The system incorporates local-only browser execution so user images never leave the device.
+
+The platform is intended for users needing fast, privacy-preserving image editing and compression directly in the browser. Its static multi-page structure supports future extensions such as batch image processing.
+
+---
+
+## 33. Jumpavix
+
+Jumpavix is a cross-platform 2D arcade game built with HTML5 Canvas, Vanilla JavaScript, CSS3, and Capacitor `8.1.0` for web and Android. It addresses simple single-screen clones by adding progressive difficulty, slow-motion mechanics, and procedural audio for casual web and mobile gamers.
+
+The frontend is developed using HTML5 Canvas (`#flappyCanvas`), CSS3, and Vanilla ES6+ JavaScript, packaged for Android (`com.oriongd.jumpavix`) via `@capacitor/android`.
+
+The application's core functionality includes 60 FPS gravity/rotation/collision physics, five progressive difficulty levels (scaling pipe speed and narrowing gaps), a slow-motion toggle, procedural Web Audio API sound effects, and adaptive keyboard (`ArrowUp`, `Space`) + touch controls (`PAUSE`, `EXIT`, `Slow Mo`).
+
+The architecture is a modular, class-based client-side engine (`VisualEffects`, `GameState`, `UIRenderer`, `GameController`) with no backend server or external database.
+
+The platform is intended for desktop and mobile arcade players, delivering an immediately playable, zero-backend game. Its Capacitor wrapper supports future extensions such as native leaderboards.
+
+---
+
+## 34. Daterakiv
+
+Daterakiv (Daterakiv Archive Vault) is a client-offline, multi-profile calendar, tasks, notes, and reminders archive vault built as a Progressive Web App (PWA). It addresses cloud-sync privacy concerns by storing all records locally in isolated browser profiles for productivity-focused individuals.
+
+The frontend is developed using React `^19.0.1`, TypeScript `~5.8.2`, Vite `^6.2.3`, and Tailwind CSS `^4.1.14`, styled with an editorial "paper and ink" aesthetic and configurable per-profile accent colors.
+
+The application's core functionality includes an interactive calendar for notes, tasks, and reminders, multiple isolated local user profiles (`ProfileContext`), and analytical productivity views (Dashboard, Trends, Focus mode, Archive, and Activity Logs).
+
+The architecture is 100% client-side with zero backend dependencies, persisting per-profile data in browser `localStorage` and enabling offline installability via `public/manifest.json` and `public/sw.js`.
+
+The system incorporates local-only storage and profile isolation so personal, work, and project timelines remain completely private.
+
+The platform is intended for users seeking a fast, distraction-free, zero-telemetry personal planner. Its modular React context architecture supports future extensions such as encrypted JSON backup/export.
+
+---
+
+## 35. Xorionhud
+
+Xorionhud is a lightweight, hardware-composited 32bpp Windows desktop identity widget built with C# and .NET 8.0 Windows Forms. It addresses static desktop backgrounds by presenting live developer focus areas, tech stacks, internship milestones, and quick-connect links in an industrial cyberpunk HUD.
+
+The frontend is developed using C# and .NET 8.0 Windows Forms with hardware-composited 32bpp transparent layering, styled as an industrial cyberpunk HUD.
+
+The application's core functionality includes displaying developer focus areas, technology stacks, internship milestones, and interactive quick-connect profile links without disrupting active desktop workflows.
+
+The architecture is a standalone Windows desktop executable with no external database or backend server required, with documentation maintained in `PRD.md`, `DESIGN.md`, and `TECH_STACK.md`.
+
+The platform is intended for desktop personalization and developer branding on Windows. Its lightweight WinForms architecture supports future extensions such as live GitHub/RSS telemetry feeds.
+
+---
+
+## 36. Nyxastrix
+
+Nyxastrix is a native Android landscape tactical puzzle and investigation game built with Kotlin and Gradle. It addresses casual mobile puzzle fatigue by combining campaign progression with multi-discipline hacking and logic challenges in a liquid-glass cyberpunk presentation.
+
+The frontend is developed natively for Android in Kotlin, featuring a landscape tactical interface styled with liquid-glass cyberpunk visuals.
+
+The application's core functionality includes campaign progression, tactical investigation grids, signal and routing puzzles, memory challenges, cryptographic ciphers, and interactive terminal command sequences.
+
+The architecture is a self-contained native Android application built with Kotlin and Gradle, managing campaign state and puzzle logic locally on-device.
+
+The platform is intended for mobile strategy and puzzle gamers who enjoy cyber-investigation themes. Its modular Kotlin architecture supports future extensions such as additional campaign chapters.
+
+---
+
+## 37. Cableronx
+
+Cableronx is a static product showcase web application for a patent-applied smart physical charging disconnect system. It addresses overnight smartphone overcharging, battery swelling, and thermal stress by presenting the proposed hardware regulator concept to prospective consumers, partners, and reviewers.
+
+The frontend is developed using React 19, Vite 8, and CSS, featuring interactive sections, animations, a 3D device hero visual (`cableronx_hero_device_1778656769196.png`), and a live demo embed.
+
+The application's core functionality includes problem/solution storytelling, technical specification breakdowns, FAQs, pre-order/early-access messaging, and a client-side contact form powered by Web3Forms.
+
+The architecture is a static frontend showcase with no embedded firmware or backend server, communicating inquiries directly through Web3Forms.
+
+The platform is intended for prospective early adopters, hardware partners, and stakeholders evaluating the Cableronx patent-applied concept.
+
+---
+
+## 38. Worldekov
+
+Worldekov (Ecosphere) is a TypeScript-based sustainability decision-support prototype spanning household, campus, and regional workflows. It addresses fragmented environmental tracking by modeling resource-efficiency decisions across multi-role user interfaces.
+
+The frontend is developed using TypeScript and Next.js-style web components, providing role-specific views for household, campus, and regional sustainability workflows.
+
+The application's core functionality includes resource consumption modeling, environmental impact tracking, and sustainability decision-support workflows across multiple operational scales.
+
+The architecture is a TypeScript web prototype designed to demonstrate multi-role environmental operations.
+
+The platform is intended for sustainability planners, campus teams, and researchers evaluating ecological decision-support tools.
+
+---
+
+## 39. TheOrionGD
+
+TheOrionGD is the main developer portfolio and system architecture showcase for Godfrey T R (`https://the-orion-gd.vercel.app/`). It addresses technical storytelling by presenting AI-native systems, XR innovations, edge biometrics, and spatial telemetry projects in a unified web platform.
+
+The frontend is developed using TypeScript, React/Next.js, Tailwind CSS, and interactive system architecture diagrams, featuring live portfolio previews and dark-mode engineering aesthetics.
+
+The application's core functionality includes project architecture showcases, skill/stack matrices, live system diagrams, and a real-time Brevo lead email notification system (`api/`).
+
+The backend/API layer utilizes serverless API routes (`api/`) integrated with Brevo for lead notifications, deployed on Vercel.
+
+The platform is intended for recruiters, engineering leaders, and collaborators exploring Godfrey T R's production systems and architecture work.
+
+---
+
+## 40. Algorivexara
+
+Algorivexara is an interactive, browser-based coding playground and skill metrics platform developed during the Prodigy InfoTech Web Development Internship. It addresses the setup friction of coding practice by providing a zero-backend, single-page workspace for students and junior developers.
+
+The frontend is developed using Vanilla HTML5, CSS3, and ES6+ JavaScript, featuring a dark glassmorphic UI with a synchronized line-numbered code editor and responsive sidebar/mobile navigation.
+
+The application's core functionality includes JavaScript, Python, and C++ code templates, a simulated promise-based execution console, RPG-style XP/level progression, activity heatmaps, and a local leaderboard.
+
+The architecture is 100% client-side with no backend server, persisting user profiles, submissions, and streaks in browser `localStorage`.
+
+The platform is intended for students and junior developers practicing algorithms in a zero-setup browser environment.
+
+---
+
+## 41. Arcadynovexa
+
+Arcadynovexa is a self-contained, local-multiplayer web arcade developed during the Prodigy InfoTech Web Development Internship. It expands a classic Tic-Tac-Toe assignment into six distinct game arenas for 2 to 8 local players on a single device.
+
+The frontend is developed using Vanilla HTML5, CSS3, HTML5 Canvas, and ES6+ JavaScript, styled in a cyberpunk retro-synth theme across `index.html`, `setup.html`, and six game pages (`ttt.html`, `dots.html`, `dice.html`, `maze.html`, `reflex.html`, `time_attack.html`).
+
+The application's core functionality includes six playable strategy, reflex, memory, and speed-typing arenas, programmatic Web Audio API sound synthesis (`AudioSynthesizer`), and HTML5 Canvas particle celebrations (`ParticleSystem`).
+
+The architecture is 100% client-side with zero external dependencies, sharing player names, custom colors, and round state across pages via `sessionStorage`.
+
+The platform is intended for local-multiplayer browser gaming without internet or backend requirements.
+
+---
+
+## 42. Meteoclimora
+
+Meteoclimora is a full-stack meteorological insights and weather operations console developed during the Prodigy InfoTech Web Development Internship. It addresses fragmented weather monitoring by combining real-time forecasting views with an operational climate dashboard.
+
+The frontend is developed using Tailwind CSS and responsive web views, presenting atmospheric metrics, forecasts, and historical trend visualizations.
+
+The application's core functionality includes weather telemetry ingestion, real-time forecasting displays, and operational climate monitoring dashboards.
+
+The backend architecture utilizes Express.js and MongoDB to handle weather API routing and persist meteorological records.
+
+The platform is intended for users and operators monitoring real-time weather conditions and climate trends.
+
+---
+
+## 43. Narrativisora
+
+Narrativisora is a static personal portfolio website developed during the Prodigy InfoTech Web Development Internship as a digital identity for Godfrey T R. It presents academic background, certifications, technical skills, and engineering projects in a "Red + Silver" dark-mode glassmorphic interface.
+
+The frontend is developed using semantic HTML5, CSS3 custom properties (`backdrop-filter` glassmorphism), and Vanilla JavaScript (`index.html`, `styles.css`, `script.js`), using responsive Grid and Flexbox layouts.
+
+The application's core functionality includes structured academic/certification showcases, interactive section navigation, and smooth UI transitions with zero framework dependencies.
+
+The architecture is 100% static client-side, requiring no backend server or build step.
+
+The platform is intended for recruiters, mentors, and peers reviewing Godfrey T R's credentials and projects.
+
+---
+
+## 44. Tickorhythra
+
+Tickorhythra is a precision browser-based chronometer, stopwatch, and Pomodoro focus timer developed during the Prodigy InfoTech Web Development Internship. It addresses `setInterval` tab-drift in web timers by using monotonic `performance.now()` timing and `requestAnimationFrame` for distraction-free time tracking.
+
+The frontend is developed using Vanilla HTML5, CSS3, and ES6+ JavaScript (`index.html`, `style.css`, `main.js`) in a dark glassmorphic UI with keyboard shortcuts (`Space`, `L`, `R`, `T`) and mobile bottom-sheet modals.
+
+The application's core functionality includes a centisecond stopwatch with lap tracking, a countdown timer, a Pomodoro focus/break timer, local Web Audio API sound synthesis, and client-side CSV lap export.
+
+The architecture is 100% client-side and offline-capable with no backend server.
+
+The platform is intended for students and professionals needing sub-millisecond, privacy-first timing and focus sessions in the browser.
+
+---
+
+## 45. Skilbentx
+
+Skilbentx is a static, animated UI/UX internship portfolio showcasing SkillCraft internship deliverables, Figma design sources, PDF presentations, and official credentials. It addresses scattered design artifacts by organizing case studies and task outcomes into a responsive bento-grid interface.
+
+The frontend is developed using static HTML, CSS, and animated web components arranged in a responsive bento-grid layout (`assets/`, `documents/`, `task-outcome/`).
+
+The application's core functionality includes interactive case-study browsing, direct access to Figma source links, embedded PDF presentations, and credential verification displays.
+
+The architecture is 100% static client-side with no backend server.
+
+The platform is intended for design recruiters and reviewers evaluating SkillCraft UI/UX internship work and deliverables.
+
+---
+
+## 46. Epyxmerkl
+
+Epyxmerkl (`v1.0.0`) is a three-tier Precision Endpoint Security and Multi-Tenant SaaS governance platform designed to monitor Windows endpoints, compute dynamic trust scores, and enforce multi-tenant security policies. It addresses endpoint visibility and compliance gaps by combining a native Windows telemetry agent, a centralized API backend, and a 3D security console for enterprise security operators.
+
+The frontend is developed using React 19 and Three.js (`epyxmerkl-app`), implementing interactive fleet health dashboards and 3D topology visualizations. The visual system incorporates a dark security-console aesthetic with responsive layouts across desktop and mobile viewports.
+
+The application's core functionality includes real-time endpoint telemetry collection, dynamic device trust scoring, multi-tenant policy enforcement, and historical audit log inspection. These modules enable operators to monitor Windows endpoints and respond to posture anomalies across isolated tenant workspaces.
+
+The backend architecture utilizes Express 5 (`epyxmerkl-backend`) paired with a C# .NET 8 Windows agent (`epyxmerkl-agent`) that streams signed heartbeats and process telemetry. Data is managed through MongoDB, supporting tenant-isolated audit logs and device state persistence.
+
+The system incorporates signed agent heartbeats, tenant-isolated access control, and policy enforcement guardrails to protect endpoint telemetry and enforce multi-tenant boundaries.
+
+The platform is intended for security operators and enterprise IT teams, providing unified endpoint governance and real-time trust visibility. Its modular three-tier architecture supports future extensions such as cross-platform agents and automated SIEM alerting.
