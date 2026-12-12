@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" fill="none">
+  <rect x="1" y="1" width="838" height="218" rx="14" fill="#0d0e11" stroke="#262830" stroke-width="1.5"/>
+  <text x="36" y="46" fill="#d4af37" font-family="ui-monospace, monospace" font-size="11">01</text>
+  <text x="72" y="46" fill="#f3f4f6" font-family="Georgia, serif" font-size="16" font-weight="600">Full Stack Developer — VDart</text>
+  <text x="804" y="46" text-anchor="end" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="11">Jan 2026</text>
+  <line x1="36" y1="64" x2="804" y2="64" stroke="#1e2028"/>
+  <text x="36" y="96" fill="#d4af37" font-family="ui-monospace, monospace" font-size="11">02</text>
+  <text x="72" y="96" fill="#f3f4f6" font-family="Georgia, serif" font-size="16" font-weight="600">UI/UX Designer — SkillCraft Technology</text>
+  <text x="804" y="96" text-anchor="end" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="11">Feb – Mar 2025</text>
+  <line x1="36" y1="114" x2="804" y2="114" stroke="#1e2028"/>
+  <text x="36" y="146" fill="#d4af37" font-family="ui-monospace, monospace" font-size="11">03</text>
+  <text x="72" y="146" fill="#f3f4f6" font-family="Georgia, serif" font-size="16" font-weight="600">Web Development Intern — Prodigy InfoTech</text>
+  <text x="804" y="146" text-anchor="end" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="11">Aug – Sep 2024</text>
+  <line x1="36" y1="164" x2="804" y2="164" stroke="#1e2028"/>
+  <text x="36" y="196" fill="#d4af37" font-family="ui-monospace, monospace" font-size="11">04</text>
+  <text x="72" y="196" fill="#f3f4f6" font-family="Georgia, serif" font-size="16" font-weight="600">Cyber Security Intern — Adaovi</text>
+  <text x="804" y="196" text-anchor="end" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="11">Jun – Jul 2024</text>
+</svg>

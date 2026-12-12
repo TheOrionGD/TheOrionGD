@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" fill="none">
+  <rect x="1" y="1" width="838" height="218" rx="14" fill="#0d0e11" stroke="#262830" stroke-width="1.5"/>
+  <text x="42" y="48" fill="#d4af37" font-family="Georgia, serif" font-size="22" font-weight="600">954</text>
+  <text x="42" y="66" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">CONTRIBUTIONS</text>
+  <text x="235" y="48" fill="#f3f4f6" font-family="Georgia, serif" font-size="22" font-weight="600">150</text>
+  <text x="235" y="66" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">ACTIVE DAYS</text>
+  <text x="430" y="48" fill="#f3f4f6" font-family="Georgia, serif" font-size="22" font-weight="600">15 days</text>
+  <text x="430" y="66" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">LONGEST STREAK</text>
+  <text x="640" y="48" fill="#f3f4f6" font-family="Georgia, serif" font-size="22" font-weight="600">Dec 9 · 36</text>
+  <text x="640" y="66" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.4">BUSIEST DAY</text>
+  <g transform="translate(42, 86)">
+    <rect x="0" y="0" width="756" height="84" rx="6" fill="#13151a" stroke="#1e2028"/>
+    <g fill="#1b1d24">
+      <rect x="10" y="10" width="10" height="10" rx="2"/><rect x="24" y="10" width="10" height="10" rx="2"/><rect x="38" y="10" width="10" height="10" rx="2"/><rect x="52" y="10" width="10" height="10" rx="2"/>
+      <rect x="66" y="10" width="10" height="10" rx="2" fill="#7c6522"/><rect x="80" y="10" width="10" height="10" rx="2"/><rect x="94" y="10" width="10" height="10" rx="2" fill="#b38e2d"/>
+      <rect x="108" y="10" width="10" height="10" rx="2"/><rect x="122" y="10" width="10" height="10" rx="2" fill="#d4af37"/><rect x="136" y="10" width="10" height="10" rx="2"/>
+      <rect x="150" y="10" width="10" height="10" rx="2" fill="#7c6522"/><rect x="164" y="10" width="10" height="10" rx="2"/><rect x="178" y="10" width="10" height="10" rx="2" fill="#d4af37"/>
+      <rect x="192" y="10" width="10" height="10" rx="2" fill="#f5c542"/><rect x="206" y="10" width="10" height="10" rx="2" fill="#b38e2d"/><rect x="220" y="10" width="10" height="10" rx="2"/>
+    </g>
+    <g fill="#7c6522" transform="translate(0, 16)">
+      <rect x="10" y="10" width="10" height="10" rx="2" fill="#1b1d24"/><rect x="24" y="10" width="10" height="10" rx="2" fill="#d4af37"/><rect x="38" y="10" width="10" height="10" rx="2"/>
+      <rect x="52" y="10" width="10" height="10" rx="2" fill="#f5c542"/><rect x="66" y="10" width="10" height="10" rx="2"/><rect x="80" y="10" width="10" height="10" rx="2" fill="#1b1d24"/>
+      <rect x="94" y="10" width="10" height="10" rx="2" fill="#d4af37"/><rect x="108" y="10" width="10" height="10" rx="2" fill="#b38e2d"/><rect x="122" y="10" width="10" height="10" rx="2"/>
+      <rect x="136" y="10" width="10" height="10" rx="2" fill="#f5c542"/><rect x="150" y="10" width="10" height="10" rx="2" fill="#d4af37"/><rect x="164" y="10" width="10" height="10" rx="2"/>
+      <rect x="178" y="10" width="10" height="10" rx="2" fill="#b38e2d"/><rect x="192" y="10" width="10" height="10" rx="2" fill="#f5c542"/><rect x="206" y="10" width="10" height="10" rx="2" fill="#d4af37"/>
+    </g>
+    <g fill="#b38e2d" transform="translate(0, 32)">
+      <rect x="10" y="10" width="10" height="10" rx="2"/><rect x="24" y="10" width="10" height="10" rx="2" fill="#1b1d24"/><rect x="38" y="10" width="10" height="10" rx="2" fill="#d4af37"/>
+      <rect x="52" y="10" width="10" height="10" rx="2"/><rect x="66" y="10" width="10" height="10" rx="2" fill="#f5c542"/><rect x="80" y="10" width="10" height="10" rx="2" fill="#d4af37"/>
+      <rect x="94" y="10" width="10" height="10" rx="2" fill="#1b1d24"/><rect x="108" y="10" width="10" height="10" rx="2" fill="#f5c542"/><rect x="122" y="10" width="10" height="10" rx="2" fill="#d4af37"/>
+      <rect x="136" y="10" width="10" height="10" rx="2"/><rect x="150" y="10" width="10" height="10" rx="2" fill="#f5c542"/><rect x="164" y="10" width="10" height="10" rx="2" fill="#d4af37"/>
+      <rect x="178" y="10" width="10" height="10" rx="2" fill="#f5c542"/><rect x="192" y="10" width="10" height="10" rx="2" fill="#d4af37"/><rect x="206" y="10" width="10" height="10" rx="2"/>
+    </g>
+    <g fill="#d4af37" transform="translate(240, 0)">
+      <rect x="10" y="10" width="10" height="10" rx="2" fill="#7c6522"/><rect x="24" y="10" width="10" height="10" rx="2"/><rect x="38" y="10" width="10" height="10" rx="2" fill="#f5c542"/>
+      <rect x="52" y="10" width="10" height="10" rx="2" fill="#1b1d24"/><rect x="66" y="10" width="10" height="10" rx="2"/><rect x="80" y="10" width="10" height="10" rx="2" fill="#f5c542"/>
+      <rect x="94" y="10" width="10" height="10" rx="2" fill="#b38e2d"/><rect x="108" y="10" width="10" height="10" rx="2"/><rect x="122" y="10" width="10" height="10" rx="2" fill="#f5c542"/>
+      <rect x="136" y="10" width="10" height="10" rx="2" fill="#d4af37"/><rect x="150" y="10" width="10" height="10" rx="2" fill="#f5c542"/><rect x="164" y="10" width="10" height="10" rx="2"/>
+      <rect x="178" y="10" width="10" height="10" rx="2" fill="#f5c542"/><rect x="192" y="10" width="10" height="10" rx="2" fill="#d4af37"/><rect x="206" y="10" width="10" height="10" rx="2" fill="#f5c542"/>
+    </g>
+  </g>
+  <text x="42" y="196" fill="#6b7280" font-family="ui-monospace, monospace" font-size="10">12 months ago</text>
+  <text x="798" y="196" text-anchor="end" fill="#6b7280" font-family="ui-monospace, monospace" font-size="10">Today</text>
+</svg>

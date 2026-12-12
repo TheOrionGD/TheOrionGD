@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="110" viewBox="0 0 840 110" fill="none">
+  <rect x="1" y="1" width="838" height="108" rx="14" fill="#0d0e11" stroke="#262830" stroke-width="1.5"/>
+  <line x1="210" y1="24" x2="210" y2="86" stroke="#262830" stroke-width="1"/>
+  <line x1="420" y1="24" x2="420" y2="86" stroke="#262830" stroke-width="1"/>
+  <line x1="630" y1="24" x2="630" y2="86" stroke="#262830" stroke-width="1"/>
+  <text x="105" y="54" text-anchor="middle" fill="#d4af37" font-family="Georgia, serif" font-size="28" font-weight="600">46+</text>
+  <text x="105" y="78" text-anchor="middle" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.6">PROJECTS SHIPPED</text>
+  <text x="315" y="54" text-anchor="middle" fill="#f3f4f6" font-family="Georgia, serif" font-size="28" font-weight="600">71</text>
+  <text x="315" y="78" text-anchor="middle" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.6">CORE CERTS</text>
+  <text x="525" y="54" text-anchor="middle" fill="#f3f4f6" font-family="Georgia, serif" font-size="28" font-weight="600">32</text>
+  <text x="525" y="78" text-anchor="middle" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.6">PUBLIC REPOSITORIES</text>
+  <text x="735" y="54" text-anchor="middle" fill="#f3f4f6" font-family="Georgia, serif" font-size="28" font-weight="600">4</text>
+  <text x="735" y="78" text-anchor="middle" fill="#8b8e98" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.6">INTERNSHIPS / OJT</text>
+</svg>
