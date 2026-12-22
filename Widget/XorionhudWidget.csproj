@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>XorionhudWidget</AssemblyName>
+    <ApplicationIcon />
+    <StartupObject>XorionhudWidget.Program</StartupObject>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Version>1.0.0</Version>
+    <AssemblyTitle>Xorionhud Identity Widget</AssemblyTitle>
+    <Product>Xorionhud Identity Widget</Product>
+    <Company>TheOrionGD</Company>
+    <Description>Official Xorionhud Desktop Identity Widget for Godfrey T. R</Description>
+  </PropertyGroup>
+
+</Project>
