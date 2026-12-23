@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" fill="none">
+  <style>
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; }
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; }
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+    @font-face { font-family: 'DM Mono'; src: url('../Portfolio/public/assets/fonts/DMMono-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; }
+  </style>
+  <!-- Section Header -->
+  <text x="2" y="18" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="bold" letter-spacing="1.2">EXPERIENCE &amp; INTERNSHIPS</text>
+  <text x="858" y="18" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" letter-spacing="1.4">04 INDUSTRY ROLES · VERTICAL TIMELINE</text>
+  <line x1="0" y1="28" x2="860" y2="28" stroke="#3f3f46" stroke-width="1"/>
+
+  <!-- Outer Container -->
+  <rect x="1" y="40" width="858" height="226" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+
+  <!-- Vertical Timeline Spine -->
+  <line x1="150" y1="62" x2="150" y2="244" stroke="#52525b" stroke-width="1.5"/>
+
+  <!-- Node 1: VDart -->
+  <circle cx="150" cy="68" r="5" fill="#d4af37"/>
+  <text x="134" y="72" text-anchor="end" fill="#d4af37" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="bold">JAN 2026</text>
+  <text x="172" y="72" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="bold">Full Stack Developer — VDart <tspan fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">(OJT · Tiruchirappalli)</tspan></text>
+  <text x="172" y="90" fill="#c0c0c0" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Shipped MERN-stack features (FenceIN) in accelerated client sprints with Agile scrums &amp; live debugging.</text>
+
+  <!-- Node 2: SkillCraft -->
+  <circle cx="150" cy="122" r="4.5" fill="#c0c0c0"/>
+  <text x="134" y="126" text-anchor="end" fill="#c0c0c0" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">FEB–MAR 2025</text>
+  <text x="172" y="126" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="bold">UI/UX Designer — SkillCraft Technology</text>
+  <text x="172" y="144" fill="#c0c0c0" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Redesigned homepage applying information architecture, visual hierarchy, and mobile-first usability.</text>
+
+  <!-- Node 3: Prodigy InfoTech -->
+  <circle cx="150" cy="176" r="4.5" fill="#c0c0c0"/>
+  <text x="134" y="180" text-anchor="end" fill="#c0c0c0" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">AUG–SEP 2024</text>
+  <text x="172" y="180" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="bold">Web Development Intern — Prodigy InfoTech</text>
+  <text x="172" y="198" fill="#c0c0c0" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Built real-time weather web app integrating OpenWeather REST APIs with dynamic DOM rendering.</text>
+
+  <!-- Node 4: Adaovi -->
+  <circle cx="150" cy="230" r="4.5" fill="#a1a1aa"/>
+  <text x="134" y="234" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">JUN–JUL 2024</text>
+  <text x="172" y="234" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="bold">Cyber Security Intern — Adaovi</text>
+  <text x="172" y="252" fill="#c0c0c0" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Engineered entropy-based password strength checker, blue-team hardening, and VM isolation (VigilCage).</text>
+</svg>

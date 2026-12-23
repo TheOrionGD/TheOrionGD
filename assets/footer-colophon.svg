@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="86" viewBox="0 0 860 86" fill="none">
+  <style>
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; }
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; }
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+    @font-face { font-family: 'DM Mono'; src: url('../Portfolio/public/assets/fonts/DMMono-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; }
+  </style>
+  <rect x="1" y="1" width="858" height="84" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+  <text x="24" y="34" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="bold">Godfrey T R <tspan fill="#d4af37">(TheOrionGD · TØG)</tspan></text>
+  <text x="24" y="56" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">Manachanallur / Tiruchirappalli, Tamil Nadu, India (621216)</text>
+
+  <text x="836" y="34" text-anchor="end" fill="#c0c0c0" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="bold">godfreytr.prof@gmail.com</text>
+  <text x="836" y="56" text-anchor="end" fill="#d4af37" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">the-orion-gd.vercel.app</text>
+</svg>

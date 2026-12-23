@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="206" viewBox="0 0 860 206" fill="none">
+  <style>
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; }
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; }
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+    @font-face { font-family: 'DM Mono'; src: url('../Portfolio/public/assets/fonts/DMMono-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; }
+  </style>
+  <!-- Section Header -->
+  <text x="2" y="18" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="bold" letter-spacing="1.2">ORION DEVSTATS · LIVE GITHUB TELEMETRY</text>
+  <text x="858" y="18" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" letter-spacing="1.4">API SYNCED · DEC 2026</text>
+  <line x1="0" y1="28" x2="860" y2="28" stroke="#3f3f46" stroke-width="1"/>
+
+  <!-- 5 Platform Cards -->
+  <rect x="1" y="42" width="162" height="90" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+  <text x="16" y="64" fill="#d4af37" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="bold">GITHUB</text>
+  <text x="16" y="86" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="bold">@TheOrionGD</text>
+  <text x="16" y="112" fill="#c0c0c0" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5">36 Repos · ★10 · 2 Forks</text>
+
+  <rect x="175" y="42" width="162" height="90" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+  <text x="190" y="64" fill="#c0c0c0" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="bold">LEETCODE</text>
+  <text x="190" y="86" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="bold">@oriongd</text>
+  <text x="190" y="112" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5">Active Solver</text>
+
+  <rect x="349" y="42" width="162" height="90" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+  <text x="364" y="64" fill="#c0c0c0" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="bold">HACKERRANK</text>
+  <text x="364" y="86" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="bold">@oriongd07</text>
+  <text x="364" y="112" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5">Verified Certs</text>
+
+  <rect x="523" y="42" width="162" height="90" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+  <text x="538" y="64" fill="#c0c0c0" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="bold">KAGGLE</text>
+  <text x="538" y="86" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="bold">@godfreytr</text>
+  <text x="538" y="112" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5">ML Contributor</text>
+
+  <rect x="697" y="42" width="162" height="90" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+  <text x="712" y="64" fill="#d4af37" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="bold">GOOGLE PLAY</text>
+  <text x="712" y="86" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="bold">CSE23A Labs</text>
+  <text x="712" y="112" fill="#c0c0c0" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5">Connify (Live)</text>
+
+  <!-- Live Language & Account Telemetry Bar -->
+  <rect x="1" y="144" width="858" height="58" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+  <text x="20" y="167" fill="#d4af37" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="bold">PRIMARY LANGUAGES (BY REPO)</text>
+  <text x="20" y="186" fill="#c0c0c0" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5">TypeScript (12) · JavaScript (11) · Kotlin (6) · HTML (2) · Java (1) · C (1)</text>
+  <text x="840" y="167" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5">FOLLOWERS 9 · FOLLOWING 29</text>
+  <text x="840" y="186" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">Since Aug 26, 2024</text>
+</svg>

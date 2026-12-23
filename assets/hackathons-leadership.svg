@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="296" viewBox="0 0 860 296" fill="none">
+  <style>
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; }
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; }
+    @font-face { font-family: 'DM Sans'; src: url('../Portfolio/public/assets/fonts/DMSans-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+    @font-face { font-family: 'DM Mono'; src: url('../Portfolio/public/assets/fonts/DMMono-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; }
+  </style>
+  <!-- Section Header -->
+  <text x="2" y="18" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="bold" letter-spacing="1.2">HACKATHONS &amp; LEADERSHIP</text>
+  <text x="858" y="18" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" letter-spacing="1.4">07 HACKATHONS · 05 LEADERSHIP ROLES</text>
+  <line x1="0" y1="28" x2="860" y2="28" stroke="#3f3f46" stroke-width="1"/>
+
+  <!-- Single-Column Editorial Container -->
+  <rect x="1" y="40" width="858" height="252" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="1.2"/>
+
+  <!-- Sub-section 1: Competitive Builds -->
+  <text x="24" y="64" fill="#d4af37" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="bold" letter-spacing="1.3">COMPETITIVE BUILDS &amp; COHORTS</text>
+  <line x1="24" y1="74" x2="836" y2="74" stroke="#27272a" stroke-width="1"/>
+
+  <text x="24" y="96" fill="#e4e4e7" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="11">01 · NHAI Innovation Hackathon 7.0 <tspan fill="#a1a1aa">— FaceShield Auth Platform</tspan></text>
+  <text x="836" y="96" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">Jun–Jul 2026</text>
+
+  <text x="24" y="118" fill="#e4e4e7" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="11">02 · AI x MedTech Startup Cohort <tspan fill="#a1a1aa">— CU-TBI · Health-In-Pixels</tspan></text>
+  <text x="836" y="118" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">Jan 2026</text>
+
+  <text x="24" y="140" fill="#e4e4e7" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="11">03 · CampusX, Codeathon 4.0, Code Sprint 6.0, Oasys IT <tspan fill="#d4af37">(Best Participant)</tspan> &amp; Jet Hackathon</text>
+  <text x="836" y="140" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">2025–2026</text>
+
+  <!-- Sub-section 2: Leadership -->
+  <line x1="24" y1="162" x2="836" y2="162" stroke="#3f3f46" stroke-width="1"/>
+  <text x="24" y="184" fill="#c0c0c0" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="bold" letter-spacing="1.3">EXECUTIVE &amp; COMMUNITY LEADERSHIP</text>
+  <line x1="24" y1="194" x2="836" y2="194" stroke="#27272a" stroke-width="1"/>
+
+  <text x="24" y="218" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="bold">Vice President — XR Club</text>
+  <text x="836" y="218" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">Executive Lead · KRCT</text>
+
+  <text x="24" y="244" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="bold">NSS Senior Coordinator</text>
+  <text x="836" y="244" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">Led 150 volunteers · 7-day community camp</text>
+
+  <text x="24" y="270" fill="#e4e4e7" font-family="'DM Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="bold">Overall &amp; Events Coordinator — Enthusia</text>
+  <text x="836" y="270" text-anchor="end" fill="#a1a1aa" font-family="'DM Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">Technical &amp; Cultural Fests · 2024 &amp; 2025</text>
+</svg>
